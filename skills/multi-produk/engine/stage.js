@@ -216,3 +216,59 @@ window.audit = () => {
   return out;
 };
 window.engineReady = true;
+
+/* ---------- Format belah: dua panel tetap di kiri dan kanan. Sisi yang dibahas melebar dan bergerak, lalu gantian. ---------- */
+const PY0 = 408, PY1 = 1236, base0 = { prepare: window.prepare, draw: window.draw, audit: window.audit }; let B2 = null;
+const isSplit = () => ep.format === "split" && ep.products.length === 2;
+function buildSplit() {
+  report.issues.length = 0; $("#scenes").style.display = "none"; $("#wipe").style.display = "none"; const root = el("scene", $("#stage")); $("#stage").insertBefore(root, $("#caps"));
+  const bg = hex(pal.bg), tone = [blend(bg, [255, 255, 255], .62), blend(bg, hex(pal.accent), .3)], ids = ep.products.map(p => p.id);
+  B2 = { root, ids, ev: [], heads: [], pts: [], sides: [] };
+  ep.scenes.forEach((s, i) => {
+    const l = tl.scenes[i], d = l.speechEnd - l.start, add = (t, k) => B2.ev.push({ t, k });
+    if (s.products.length === 1) add(l.start, ids.indexOf(s.products[0]));
+    else { add(l.start, -1); const p = (s.points ?? []).map(x => ({ x, t: phraseAt(l, x.at, l.start + d * .1) })).sort((a, b) => a.t - b.t); if (p.length > 1) { p.forEach(q => add(Math.max(q.t - .12, l.start + .02), ids.indexOf(q.x.product))); add(Math.max(p.at(-1).t + .9, l.end - 1), -1); } else if (i === 0) { add(l.start + d * .2, 0); add(l.start + d * .5, 1); add(l.start + d * .8, -1); } }
+    const T = s.title, old = B2.heads.at(-1); if (!old || old.T !== T) B2.heads.push({ T, t: l.start, s });
+    (s.points ?? []).forEach((p, k) => B2.pts.push({ p, k: ids.indexOf(p.product), from: phraseAt(l, p.at, l.start + .3), to: tl.scenes[i].end }));
+    (s.button ? [s] : []).forEach(() => { B2.cta = { d: el("cta", root, `<span>${esc(s.button)}</span>`, st.cta + ";z-index:3;top:1108px"), t: l.start }; });
+  });
+  B2.ev.sort((a, b) => a.t - b.t);
+  ids.forEach((id, k) => {
+    const p = el("panel", root, "", `position:absolute;overflow:hidden;top:${PY0}px;height:${PY1 - PY0}px;background:rgb(${tone[k]});border-radius:${k ? "44px 0 0 44px" : "0 44px 44px 0"}`), shots = [];
+    ep.scenes.forEach((s, i) => (s.shots ?? []).filter(x => x.product === id && x.photo).forEach(x => { const l = tl.scenes[i], f = photos[id + "/" + x.photo], t = x.at ? phraseAt(l, x.at, l.start) : l.start; if (shots.at(-1)?.x.photo === x.photo) return; if (!f.missing && ratio(f.edge, tone[k]) < 1.35) report.plates.push(`${s.id}/${id}`); const g = place(f, 600, 470); shots.push({ x, f, g, t, d: el("actor", p, f.missing ? `<div class="slot" style="width:${g.bw}px;height:${g.bh}px;left:${-g.bw / 2}px;top:${-g.bh / 2}px"><b>Foto ${x.photo}</b><br>belum ada</div>` : `<img src="${f.src}" style="width:${g.w}px;height:${g.h}px;left:${-g.ox}px;top:${-(g.oy - g.bh / 2)}px">`) }); }));
+    const nm = esc(ep.products[k].name), nz = fit(nm, st.tag, 330, 60, 50, 30, "nama " + id); B2.sides.push({ id, p, shots, name: el("tag", root, `<div style="${st.tag};font-size:${nz}px">${nm}</div>`, "width:345px;left:0;top:0;text-align:center;z-index:2") });
+  });
+  B2.heads.forEach(h => { let inner = esc(h.T); const w = inner.split(" "); if (st.lastWord && w.length > 1) { const m = w.splice(-Math.min(2, w.length - 1)).join(" "); inner = `${w.join(" ")} <span style="${st.lastWord}">${m}</span>`; } const z = fit(inner, st.title, 860, 170, st.size[0] * 1.12, st.size[1], `judul "${h.T}"`); h.d = el("head", root, `<div style="${st.title};font-size:${z}px;text-wrap:balance">${inner}</div>`, "top:0;text-align:center"); h.y = 272 - h.d.offsetHeight / 2; });
+  B2.pts.forEach(q => { const z = fit(esc(q.p.text), st.title, 335, 128, 54, 34, `poin "${q.p.text}"`); q.d = el("pts", root, `<div style="${st.title};font-size:${z}px;text-align:center;text-wrap:balance">${esc(q.p.text)}</div>`, "width:345px;left:0;top:0;text-align:center"); });
+}
+/** Seberapa besar perhatian ke kiri: 1 kiri, -1 kanan, 0 seimbang. */
+function focusAt(t) { const v = k => k === 0 ? 1 : k === 1 ? -1 : 0; let x = v(B2.ev[0].k); B2.ev.forEach(e => { if (t > e.t) x = mix(x, v(e.k), Math.min(1.04, spring(t - e.t, .7, 7.5))); }); return x; }
+function drawSplit(t) {
+  $("#bg").innerHTML = st.decor(t, { words: "" }); const F = focusAt(t), seam = 540 + 225 * F, both = 1 - Math.min(1, Math.abs(F)), first = B2.ev[0].t;
+  const cta = B2.cta && t >= B2.cta.t - .1;
+  B2.sides.forEach((a, k) => {
+    const on = clamp(.5 + .5 * F * (k ? -1 : 1)), lit = Math.min(1, on * 2), pw = k ? 1080 - seam - 7 : seam - 7, x0 = k ? seam + 7 : 0; a.p.style.left = x0 + "px"; a.p.style.width = pw + "px";
+    // Lompatan kecil setiap kali giliran sisi ini mulai, dan ayunan halus selama dibahas.
+    let turn = -9; B2.ev.forEach(e => { if (e.t <= t && (e.k === k || e.k === -1)) turn = e.k === k ? e.t : e.t + k * .28; }); if (turn > t) turn = -9;
+    const u = t - turn, hop = u < 1.25 ? Math.abs(Math.sin(Math.PI * u / .42)) * Math.exp(-2.4 * u) * 78 : 0, sway = Math.sin((t + k) * 2.4) * lit, rot = (u < 1.25 ? Math.sin(u * 15) * Math.exp(-3 * u) * 5 : 0) + sway * 1.3, squash = u < 1.25 ? Math.cos(2 * Math.PI * u / .42) * Math.exp(-3.4 * u) * .05 : 0;
+    let q = 0; a.shots.forEach((x, i) => { if (t >= x.t - .02) q = i; });
+    a.shots.forEach((x, i) => {
+      const s = i === q ? 0 : i === q - 1 ? 1 : 9, age = t - a.shots[q].t; if (s === 9 || s === 1 && age > .4) { x.d.style.visibility = "hidden"; return; }
+      const dir = k ? 1 : -1, enter = i === 0 && q === 0 ? 1 : spring(age, 1.5, 7.5), tw = Math.max(250, pw * .84), z0 = Math.min(tw / x.g.bw, (cta ? 400 : 452) / x.g.bh), nx = a.shots[q + 1]?.t ?? tl.total, grow = 1 + .07 * clamp(age / Math.max(1, nx - a.shots[q].t)) * lit; let z = z0 * grow, dx = s ? -dir * pw * 1.1 * ease(age / .3) : dir * pw * .9 * (1 - enter), fy = 0, fx = 0;
+      if (!s && x.x.motion === "detail-zoom" && x.x.focus) { const e = ease((age - .9) / .8) * lit; z *= mix(1, x.x.zoom ?? 1.5, e); fx = -(x.x.focus[0] - .5) * x.g.bw * z * e; fy = -(x.x.focus[1] - .5) * x.g.bh * z * e; }
+      x.d.style.visibility = "visible"; x.d.style.opacity = mix(.42, 1, lit); x.d.style.transform = `translate(${pw / 2 + dx + fx}px,${(cta ? 380 : 392) + fy - hop + sway * 5}px) rotate(${rot}deg) scale(${z * (1 + squash)},${z * (1 - squash)})`; x.d.firstChild.style.filter = lit < .98 ? `saturate(${mix(.25, 1, lit)})` : "";
+    });
+    const c = clamp(x0 + pw / 2, 78 + 172, 985 - 172), wide = clamp((pw - 380) / 120); show(a.name, wide * (t < first + .05 ? 1 : 1)); a.name.style.transform = `translate(${c - 172}px,${PY0 + 34}px)`;
+    a.c = c; a.wide = wide; a.on = on;
+  });
+  B2.pts.forEach(q => { const a = B2.sides[q.k], e = t - q.from, o = t < q.to ? clamp(e / .12) * a.wide : 0; show(q.d, o); const z = mix(1, 1.32, clamp(a.on * 2 - 1)) * mix(.75, 1, spring(e, 1.9, 8)); q.d.style.transform = `translate(${a.c - 172}px,${PY0 + 660}px) scale(${z})`; });
+  B2.heads.forEach((h, i) => { const nx = B2.heads[i + 1]?.t ?? 1e9, e = t - h.t + (i ? 0 : 1), o = t >= nx ? 1 - clamp((t - nx) / .14) : clamp((e - (i ? .12 : 0)) / .16); show(h.d, i === 0 || t >= h.t ? o : 0); h.d.style.transform = `translateY(${h.y + (1 - out((e - .1) / .4)) * 44}px)`; });
+  if (B2.cta) { const e = t - B2.cta.t - .1; show(B2.cta.d, clamp(e / .15)); B2.cta.d.style.transform = `scale(${mix(.7, 1, spring(e, 1.7, 7.5)) * (1 + (e > 1 ? Math.sin(e * 6) * .015 : 0))})`; }
+  caps.forEach(c => { const on = t >= c.from && t < c.to; show(c.d, on ? 1 : 0); if (on) c.sp.forEach((x, k) => { x.style.color = t >= c.words[k].start && t < (c.words[k + 1]?.start ?? c.words[k].end + .1) ? pal.accent : pal.ink; }); });
+}
+window.prepare = async d => { const r = await base0.prepare(d); if (isSplit()) buildSplit(); return r; };
+window.draw = async t => isSplit() ? drawSplit(t) : base0.draw(t);
+window.audit = () => {
+  if (!isSplit()) return base0.audit(); const out = [], L = [...B2.heads.map(h => ["judul", h.d]), ...B2.sides.map(a => ["nama " + a.id, a.name]), ...B2.pts.map(p => ["poin", p.d]), ["tombol", B2.cta?.d], ...caps.map(c => ["subtitle", c.d])].filter(([, d]) => d && d.style.visibility !== "hidden" && Number(d.style.opacity) > .9).map(([n, d]) => { const r = document.createRange(); r.selectNodeContents(d); const b = r.getBoundingClientRect(); return { n, x0: b.left, x1: b.right, y0: b.top, y1: b.bottom }; });
+  L.forEach((a, i) => { if (a.x0 < 78 || a.x1 > 1002 || a.y0 < 150 || a.y1 > 1430) out.push(`${a.n} keluar area aman`); L.slice(i + 1).forEach(b => { if (Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0) > 6 && Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0) > 6) out.push(`${a.n} menabrak ${b.n}`); }); }); return out;
+};
