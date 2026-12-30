@@ -62,6 +62,7 @@ Urutan lengkap 24 langkah ada di [WORKFLOW.md](../../WORKFLOW.md). Cara menangan
 - `focus: [x, y]` menunjuk bagian produk, dihitung dari **badan produknya**, bukan tepi foto. `[0,0]` kiri atas, `[.5,.5]` tengah, `[1,1]` kanan bawah.
 - `measure` menggambar garis ukuran. Labelnya wajib sama dengan nilai bukti.
 - `limitations` setiap produk harus benar-benar terdengar atau terlihat di video. Validator menolaknya bila tidak.
+- `"format": "split"` (dua produk) memasang panel kiri dan kanan dari awal sampai akhir. Sisi yang dibahas melebar, lalu gantian. Beri judul yang sama pada adegan satu topik, supaya foto kedua sisi berganti bersamaan. **Pasangan foto wajib satu arah dan satu pose**: samping dengan samping, tiga perempat dengan tiga perempat, belakang dengan belakang.
 - `size` pada produk (0.4 sampai 1) menjaga perbandingan tinggi antarproduk tetap wajar.
 
 Contoh yang lolos pemeriksaan naskah ada di `examples/`.
