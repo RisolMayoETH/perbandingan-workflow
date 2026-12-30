@@ -1,5 +1,15 @@
 # Perubahan
 
+## 2.0.0-rc.2 (31 Desember 2026)
+
+- **Format kiri-kanan** (`"format": "split"`), bawaan untuk proyek baru berisi dua produk. Proyek lama tidak berubah.
+- Panduan baru: [format kiri-kanan](skills/multi-produk/panduan/format-belah.md) dan [suara](skills/multi-produk/panduan/suara.md).
+- `render.mjs --draft`: draf bergerak tanpa narator, untuk dinilai sebelum membuat suara.
+- `voice-import.mjs`: memasang satu MP3 beserta waktu katanya.
+- `photos.py clean`: menetralkan rona hijau. `photos.py qc` sekarang memperingatkan rona itu.
+- Validator menolak pasangan foto yang tidak sepose dan topik yang hanya membahas satu sisi.
+- Dua produk melebar disusun atas bawah pada format lama, dan ekor huruf judul tidak lagi terpotong.
+
 ## 2.0.0-rc.1 (30 Desember 2026)
 
 Arah baru: menjelaskan 2 sampai 4 produk, bukan mempertandingkan dua produk.

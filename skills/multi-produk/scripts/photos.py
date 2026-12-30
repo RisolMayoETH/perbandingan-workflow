@@ -189,7 +189,7 @@ def cmd_key(job, args):
     return 1 if bad else 0
 
 
-def inspect(path, raw, key, pieces):
+def inspect(path, raw, key, pieces, native=False):
     """Kembalikan (issues berat, issues ringan, data)."""
     hard, soft = [], []
     im = Image.open(path)
@@ -234,6 +234,12 @@ def inspect(path, raw, key, pieces):
         hard.append(f"{lost:.0%} badan produk ikut tembus pandang")
     elif lost > 0.025:
         soft.append(f"{lost:.0%} badan produk setengah tembus, periksa kaca atau bagian yang terhapus")
+    # Pantulan layar pada produk gelap tidak terlihat dari selisih besar, jadi dihitung relatif terhadap kecerahannya.
+    if key == "green" and not native:
+        c = rgb.astype(np.float32)
+        cast = vis & (c[..., 1] > np.maximum(c[..., 0], c[..., 2]) * 1.12 + 5)
+        if cast.sum() > vis.sum() * 0.004:
+            soft.append(f"rona hijau di {cast.sum() / vis.sum():.1%} produk, jalankan photos.py clean")
     lum = rgb @ np.array([0.2126, 0.7152, 0.0722])
     # Bayangan: gelap dan setengah tembus. Bercak: gelap dan pekat menempel di bawah produk.
     sh = (al > 10) & (al < 190) & (lum < 70)
@@ -275,6 +281,27 @@ def safe(job, rel):
     return f
 
 
+def cmd_clean(job, args):
+    """Netralkan rona hijau sisa layar. Hanya untuk produk yang memang tidak punya warna hijau."""
+    n = 0
+    for p in load(job)["products"]:
+        if args.product and p["id"] != args.product or p["chroma"]["key"] != "green":
+            continue
+        for x in p.get("photos", []):
+            f = safe(job, x["file"])
+            if args.photo and x["id"] != args.photo or not os.path.exists(f):
+                continue
+            a = np.asarray(Image.open(f).convert("RGBA")).copy()
+            top = np.maximum(a[..., 0], a[..., 2])
+            hit = (a[..., 1] > top) & (a[..., 3] > 0)
+            a[..., 1] = np.where(hit, top, a[..., 1])
+            Image.fromarray(a).save(f, optimize=True)
+            n += 1
+            print(f"{p['id']} {x['id']}: {int(hit.sum())} piksel dinetralkan")
+    print(f"{n} foto dibersihkan. Lihat hasilnya, lalu jalankan lagi photos.py qc {job}")
+    return 0
+
+
 def cmd_qc(job, args):
     ep = load(job)
     out = {}
@@ -286,7 +313,7 @@ def cmd_qc(job, args):
                 continue
             stem = os.path.splitext(os.path.basename(x["file"]))[0]
             key = "matte" if find(os.path.join(job, "matte", p["id"]), stem) else p["chroma"]["key"]
-            hard, soft, data = inspect(f, find(os.path.join(job, "raw", p["id"]), stem), key, int(p.get("pieces", 1)))
+            hard, soft, data = inspect(f, find(os.path.join(job, "raw", p["id"]), stem), key, int(p.get("pieces", 1)), (p["chroma"].get("conflict") or {}).get("green", 1) > 0.01)
             hs = data.pop("_hash", None)
             if hs is not None:
                 for other, oh, ob in seen:
@@ -319,7 +346,7 @@ def cmd_qc(job, args):
 
 if __name__ == "__main__":
     q = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    q.add_argument("command", choices=["colors", "key", "qc"])
+    q.add_argument("command", choices=["colors", "key", "clean", "qc"])
     q.add_argument("job")
     q.add_argument("--product")
     q.add_argument("--photo")
@@ -327,4 +354,4 @@ if __name__ == "__main__":
     n = q.parse_args()
     if not os.path.exists(os.path.join(n.job, "episode.json")):
         sys.exit("GAGAL: episode.json tidak ada di " + n.job)
-    sys.exit({"colors": cmd_colors, "key": cmd_key, "qc": cmd_qc}[n.command](n.job, n) or 0)
+    sys.exit({"colors": cmd_colors, "key": cmd_key, "clean": cmd_clean, "qc": cmd_qc}[n.command](n.job, n) or 0)

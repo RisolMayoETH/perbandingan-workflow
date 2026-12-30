@@ -2,9 +2,9 @@
 
 Skill untuk membuat video affiliate yang **menjelaskan 2 sampai 4 produk** di Shopee Video dan TikTok, supaya penonton tahu mana yang cocok untuk kebutuhannya.
 
-Versi 2.0.0-rc.1. Tidak ada maskot, skor, atau pemenang. Foto produknya fotorealistis, dibuat di AI Image Generator berdasarkan foto asli.
+Versi 2.0.0-rc.2. Tidak ada maskot, skor, atau pemenang. Foto produknya fotorealistis, dibuat di AI Image Generator berdasarkan foto asli.
 
-**[Workflow 24 langkah](WORKFLOW.md)** · **[Instruksi skill](skills/multi-produk/SKILL.md)** · [Panduan agent](skills/multi-produk/PANDUAN-AGENT.md) · [Runbook](skills/multi-produk/RUNBOOK.md) · [Perubahan](CHANGELOG.md)
+**[Format kiri-kanan](skills/multi-produk/panduan/format-belah.md)** · **[Workflow 24 langkah](WORKFLOW.md)** · **[Instruksi skill](skills/multi-produk/SKILL.md)** · [Panduan agent](skills/multi-produk/PANDUAN-AGENT.md) · [Runbook](skills/multi-produk/RUNBOOK.md) · [Perubahan](CHANGELOG.md)
 
 ## Yang bisa dibuat
 
@@ -15,18 +15,20 @@ Versi 2.0.0-rc.1. Tidak ada maskot, skor, atau pemenang. Foto produknya fotoreal
 | Panduan varian | Rak 3, 4, atau 5 susun buat dapur sempit? |
 | Satu masalah, beberapa barang | Kamar gelap, lampunya yang mana? |
 
+Untuk dua produk, tampilannya **kiri dan kanan**. Sisi yang sedang dibahas melebar, lalu gantian.
+
 ## Yang kamu kerjakan
 
 Kamu tidak perlu menulis kode. Tugasmu hanya empat:
 
 1. **Ambil data produk.** Pakai ekstensi Chrome Affiliate Auto-Factory di halaman produk Shopee, untuk setiap produk. Hasilnya satu ZIP per produk di folder Unduhan. Ekstrak dulu.
 2. **Buat foto dari prompt.** Agent memberi 8 prompt per produk. Dua produk berarti 16 gambar, empat produk berarti 32. Buat di AI Image Generator, lalu simpan di folder yang disebut agent.
-3. **Setujui preview gambar.** Agent mengirim satu lembar berisi semua adegan.
+3. **Setujui preview gambar.** Agent mengirim satu lembar berisi semua adegan dan draf bergerak tanpa narator.
 4. **Setujui preview video.** Setelah itu video akhir dibuat.
 
 Sisanya dikerjakan agent. Mulai dengan mengirim ini:
 
-> Baca `skills/multi-produk/SKILL.md`, lalu buat video dari folder `kipas-a` dan `kipas-b`. Berhenti dan kirim preview gambarnya dulu.
+> Baca `skills/multi-produk/PANDUAN-AGENT.md`, `SKILL.md`, dan `panduan/format-belah.md`. Buat video kiri-kanan dari folder `kipas-a` dan `kipas-b`. Berhenti dan kirim lembar gambar serta draf bergeraknya dulu, sebelum membuat suara.
 
 Belum punya data ekstensinya? Kirim tautan, tangkapan layar halaman produk, dan foto aslinya ke agent. Agent bisa mengisi datanya manual.
 
@@ -50,7 +52,7 @@ Perintah terakhir membuat `examples/kipas-biasa-vs-3in1/preview/lembar.jpg`. Buk
 | `skills/multi-produk/scripts` | Semua perintah, dari mengambil data sampai render |
 | `skills/multi-produk/engine` | Mesin tata letak dan animasi, 10 style |
 | `skills/multi-produk/config` | Format cerita, foto, durasi, palet, dan suara |
-| `skills/multi-produk/panduan` | Sembilan panduan pendek |
+| `skills/multi-produk/panduan` | Sebelas panduan pendek |
 | `skills/multi-produk/examples` | Enam contoh bertanda simulasi, dengan prompt foto lengkap |
 | `skills/multi-produk/colab` | Render di Google Colab |
 | `legacy/timbang-produk` | Versi 1, tetap bisa dipakai untuk proyek lama |

@@ -40,7 +40,7 @@ main(import.meta.url, () => {
     evidence.push(...evidenceFromSpecs(p.specifications, id));
   });
   const urls = products.map(p => p.url?.split("?")[0]).filter(Boolean), mode = opt("mode") ?? (products.some(p => p.generic) ? "upgrade" : urls.length > 1 && new Set(urls).size === 1 ? "variants" : "same-category");
-  write(path.join(d, "episode.json"), { schemaVersion: 2, slug, platform: opt("platform", "shopee"), mode, duration: opt("duration", products.length > 2 ? "detailed" : "standard"), story: null, question: "ISI", products, evidence, hooks: [], hook: 0, scenes: [], look: {} });
+  write(path.join(d, "episode.json"), { schemaVersion: 2, ...(products.length === 2 ? { format: "split" } : {}), slug, platform: opt("platform", "shopee"), mode, duration: opt("duration", products.length > 2 ? "detailed" : "standard"), story: null, question: "ISI", products, evidence, hooks: [], hook: 0, scenes: [], look: {} });
   write(path.join(d, "analysis.json"), { question: Object.values(ANALYSIS), products: Object.fromEntries(products.map(p => [p.id, Object.fromEntries(Object.keys(ANALYSIS).map(k => [k, "ISI"]))])) });
   for (const p of products) for (const x of ["raw", "photos", "matte"]) fs.mkdirSync(path.join(d, x, p.id), { recursive: true });
   console.log(`Folder kerja: ${d}\nMode: ${mode}, ${products.length} produk\n${products.map(p => `- ${p.id}: ${p.fullName}${p.generic ? " (generik, tidak ditautkan)" : `, ${p.refs.length} foto`}`).join("\n")}\nBerikutnya: isi analysis.json, lalu verifikasi bukti di episode.json`);

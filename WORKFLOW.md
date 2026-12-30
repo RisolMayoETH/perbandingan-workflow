@@ -14,18 +14,18 @@
 | 6 | Tulis satu pertanyaan pembelian | A | `question` | |
 | 7 | Pilih format cerita, `outline.mjs` | A | Kerangka adegan | |
 | 8 | Tulis dan nilai minimal 5 hook | A | `hooks[]` | |
-| 9 | Tulis adegan | A | `scenes[]` | `--stage script` |
+| 9 | Tulis adegan. Dua produk: ikuti [format kiri-kanan](skills/multi-produk/panduan/format-belah.md) | A | `scenes[]` | `--stage script` |
 | 10 | Review naskah oleh lima peran, lalu revisi | A | `review.json` | |
 | 11 | Isi identitas dan pilih layar, `photos.py colors` | A, S | `identity`, `chroma` | |
 | 12 | Buat prompt, `photo-prompts.mjs` | S | `prompts/`, 8 per produk | |
 | 13 | Pengguna membuat foto 01. Agent membandingkannya dengan foto asli | P, A | `raw/.../01` | |
 | 14 | Pengguna membuat foto 02 sampai 08 dengan 01 sebagai acuan. Agent membandingkan lagi | P, A | `raw/` | |
 | 15 | Potong latar, `photos.py key` | S | `photos/` | |
-| 16 | Periksa mutu dan kemiripan | S, A | `qc/` | `photos.py qc`, `confirm-photo.mjs` |
+| 16 | Periksa mutu, kemiripan, dan pasangan foto kiri-kanan | S, A | `qc/` | `photos.py qc`, `confirm-photo.mjs` |
 | 17 | Undi style dan palet, `pick-look.mjs` | S | `look` | `--stage assets`, lalu `--stage preview` |
-| 18 | Preview gambar | S | `preview/lembar.jpg` | |
+| 18 | Preview gambar dan draf bergerak | S | `preview/lembar.jpg`, `preview/draf-gerak.mp4` | |
 | 19 | **Berhenti. Pengguna menyetujui gambar** | **P** | `approvals.json` | |
-| 20 | Buat suara, `voice.mjs` | S | `audio/` | `--stage audio` |
+| 20 | Buat suara, `voice.mjs` atau `voice-import.mjs` | S | `audio/` | `--stage audio` |
 | 21 | Preview video 360x640 | S | `preview/video.mp4` | |
 | 22 | Review preview oleh lima peran, lalu revisi | A | `review.json` | |
 | 23 | **Berhenti. Pengguna menyetujui video** | **P** | `approvals.json` | `--stage final` |

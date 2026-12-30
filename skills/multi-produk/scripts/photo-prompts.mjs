@@ -18,6 +18,7 @@ export function buildPrompts(ep) {
       "Create ONE photorealistic commercial product photograph, vertical 3:4, high resolution. A single image of a single view. Not a collage, grid or split panel.",
       p.generic ? `Subject: an ordinary, unbranded, good-condition example of this product type: ${p.fullName}. No logo and no brand name. Do not make it look old, dirty or cheap.` : `Subject (reference label, do not print it): ${p.fullName}${p.variant ? `, variant ${p.variant}` : ""}. The attached original seller photographs are the only authority for the product.`,
       `View: ${x.view}.`,
+      ...(ep.format === "split" ? [`Pairing: this photo is shown side by side with the same view of another product. The front of the product must point toward the ${p.id === ep.products[0].id ? "LEFT" : "RIGHT"} edge of the frame (for a straight front, rear or top view, keep it centered and symmetrical). Same camera height and distance as the paired photo.`] : []),
       ...(x.focus ? [`Feature to make clearly visible: ${x.focus}.`] : []),
       `Camera: ${r.lens} look, ${r.angle}. Lighting: ${r.light}, color-neutral.`,
       ...(keep.length ? [`Identity lock, keep exactly: ${keep.join("; ")}.`] : []),

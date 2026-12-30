@@ -56,6 +56,7 @@ function checkScript(dir, ep, E, W) {
   const P = ep.products ?? [], ids = new Set(P.map(p => p.id));
   if (P.length < 2 || P.length > 4) E(`Jumlah produk harus 2 sampai 4, sekarang ${P.length}`);
   if (ids.size !== P.length) E("ID produk ganda");
+  if (ep.format !== undefined && ep.format !== "split") E('format hanya boleh "split", atau dihapus'); if (ep.format === "split" && P.length !== 2) E('"format": "split" hanya untuk tepat dua produk');
   for (const p of P) {
     const n = `produk ${p.id}`;
     if (!/^[a-z0-9-]+$/.test(p.id ?? "")) E(`${n}: id tidak sah`);
@@ -192,6 +193,7 @@ export const photoFile = (ep, pid, id) => ep.products.find(p => p.id === pid)?.p
 function checkShots(dir, ep, E0, W, need, look) {
   const styles = config("styles"), st = styles[ep.look?.style], E = E0, L = look ? E0 : () => {};
   if (look) { if (!st) E("Style belum diundi. Jalankan scripts/pick-look.mjs"); if (!Object.hasOwn(config("palettes"), ep.look?.palette ?? "")) E("Palet belum diundi. Jalankan scripts/pick-look.mjs"); }
+  if (!look) for (const x of pairProblems(ep)) E(x);
   const footage = ep.products.some(p => p.footage?.length); if (st?.footage && !footage) L(`Style ${ep.look.style} membutuhkan rekaman asli`);
   let prev = null, same = 0;
   ep.scenes.forEach(s => {
@@ -208,6 +210,16 @@ function checkShots(dir, ep, E0, W, need, look) {
     const key = s.shots.map(x => x.motion).join(); same = key === prev ? same + 1 : 0; prev = key; if (same) L(`${n}: gerakannya sama dengan adegan sebelumnya (${key})`);
   });
   const kinds = new Set(ep.scenes.flatMap(s => (s.shots ?? []).map(x => x.motion))); if (ep.scenes.length > 3 && kinds.size < 3) L("Pakai minimal 3 jenis gerakan");
+}
+/** Dua panel: foto kiri dan kanan pada topik yang sama harus sepose, dan setiap topik membahas kedua sisi. */
+export const POSES = ["samping", "serong", "depan", "belakang", "atas", "alas", "jajaran", "detail"];
+export function pairProblems(ep) {
+  if (ep.format !== "split" || ep.products?.length !== 2) return []; const out = [], T = []; for (const s of ep.scenes ?? []) { if (T.at(-1)?.title !== s.title) T.push({ title: s.title, S: [] }); T.at(-1).S.push(s); }
+  for (const t of T) {
+    const f = ep.products.map(p => t.S.flatMap(s => s.shots ?? []).filter(x => x.product === p.id && x.photo).map(x => p.photos?.find(y => y.id === x.photo)).filter(Boolean));
+    if (f.some(x => !x.length)) { out.push(`topik "${t.title}": hanya membahas satu sisi. Beri kedua produk giliran dengan judul yang sama`); continue; } if (f[0].length !== f[1].length) { out.push(`topik "${t.title}": jumlah foto kiri dan kanan berbeda`); continue; }
+    f[0].forEach((a, i) => { const b = f[1][i]; for (const x of [a, b]) if (x.pose && !POSES.includes(x.pose)) out.push(`pose "${x.pose}" tidak dikenal: ${POSES.join(", ")}`); if (a.pose && b.pose ? a.pose !== b.pose : a.id !== b.id) out.push(a.pose && b.pose ? `topik "${t.title}": foto kiri ${a.id} ${a.pose}, foto kanan ${b.id} ${b.pose}. Pasangannya harus sepose` : `topik "${t.title}": foto kiri ${a.id} dan kanan ${b.id} berbeda nomor. Lihat fotonya, lalu isi "pose" pada kedua foto`); });
+  } return out;
 }
 function checkAssets(dir, ep, E, W, tl) {
   for (const x of reviewProblems(dir, "script")) E(x);

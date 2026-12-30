@@ -12,13 +12,21 @@ Baca ini sebelum menyentuh proyek apa pun. Berlaku untuk Claude, Codex, Gemini, 
 
 Skrip menolak bila urutan dilompati. Jangan mengakali penolakan dengan mengubah skrip, `approvals.json`, `review.json`, atau `qc/confirmed.json` secara manual.
 
+## Dua produk: pakai format kiri-kanan
+
+`start.mjs` memasang `"format": "split"` untuk dua produk. Baca [panduan format kiri-kanan](panduan/format-belah.md) sampai selesai sebelum menulis adegan. Tiga hal yang paling sering terlewat:
+
+1. Dua adegan dalam satu topik harus memakai **judul yang sama persis**.
+2. Pasangan foto harus **sepose dan searah**. Lihat gambarnya, jangan percaya nomornya.
+3. Kirim **draf bergerak** sebelum membuat suara.
+
 ## Dua titik berhenti
 
 Agent **wajib berhenti dan menunggu jawaban pengguna** di dua tempat:
 
 | Kapan | Yang dikirim | Yang ditanyakan |
 |---|---|---|
-| Setelah `render.mjs --images` | `preview/lembar.jpg` dan `preview/kalimat.md` | Apakah gambar, teks, dan urutannya sudah pas? Adakah kalimat yang tidak benar? |
+| Setelah `render.mjs --images` dan `--draft` | `preview/lembar.jpg`, `preview/kalimat.md`, dan `preview/draf-gerak.mp4` | Apakah gambar, gerakan, teks, dan urutannya sudah pas? Adakah kalimat yang tidak benar? |
 | Setelah `render.mjs --video` dan review preview selesai | `preview/video.mp4` | Apakah suara, gerakan, dan subtitle sudah pas? |
 
 Contoh jawaban revisi dari pengguna: "Adegan 3 ganti fotonya", "suaranya kecepetan", "judul adegan 2 kepanjangan". Kerjakan yang diminta saja, lalu buat preview lagi.
@@ -48,6 +56,9 @@ Membuat gambar di AI Image Generator (kecuali agent punya alatnya), menyetujui p
 | Mengisi foto yang belum ada dengan ilustrasi | Kirim prompt, lalu tunggu fotonya |
 | Menulis "pasti awet" karena bahannya tebal | Tulis bahannya saja |
 | "8 bilah jadi lebih kencang" | "8 bilah. Kekuatan anginnya tidak ditulis penjual." |
+| Menulis naskah sebelum membaca `ref/` dan `seller.txt` | Baca data dan foto asli dulu |
+| Memasangkan foto kiri dan kanan dari nomornya | Lihat gambarnya, lalu isi `pose` |
+| Membuat suara berkali-kali untuk mencoba | Setujui gambar dan gerakan dulu, lalu buat suara sekali |
 | Memakai spesifikasi toko lain | Pakai data dari tautan yang dijual |
 | Memberi nilai 10 dan "tidak ada masalah" | Tulis masalah yang paling mengganggu, lalu perbaiki |
 | Mengatakan "sudah diuji" padahal belum | Sebutkan perintah yang dijalankan dan hasilnya |

@@ -9,11 +9,12 @@ npm install
 python -m pip install -r requirements.txt
 ```
 
-**Suara.** Ada tiga pilihan, cukup satu:
+**Suara.** Ada empat pilihan, cukup satu. Rinciannya di [panduan suara](panduan/suara.md):
 
 | Pilihan | Biaya | Perintah |
 |---|---|---|
 | ElevenLabs | Kredit akunmu | Isi kunci, lalu `voice.mjs J` |
+| Satu MP3 dan waktu kata, misalnya dari konektor ElevenLabs | Kredit akunmu | `voice-import.mjs J suara.mp3 kata.json` |
 | Edge | Gratis | `voice.mjs J --edge` |
 | Rekaman sendiri | Gratis | Simpan `audio/source/<id adegan>.wav`, lalu `voice.mjs J --files` |
 
@@ -61,7 +62,8 @@ node scripts/confirm-photo.mjs job/kipas product-a 01  # ulangi untuk setiap fot
 
 node scripts/pick-look.mjs job/kipas
 node scripts/validate.mjs job/kipas --stage assets
-node scripts/render.mjs job/kipas --images             # BERHENTI, kirim lembar.jpg
+node scripts/render.mjs job/kipas --images
+node scripts/render.mjs job/kipas --draft              # BERHENTI, kirim lembar.jpg, kalimat.md, dan draf-gerak.mp4
 node scripts/approve.mjs job/kipas images --note "kalimat pengguna"
 
 node scripts/voice.mjs job/kipas
@@ -89,6 +91,7 @@ Slot foto tampil sebagai kotak bertulisan nama foto. Lembar ini tidak bisa diset
 | Yang salah | Perintah |
 |---|---|
 | Satu foto jelek | Ganti berkas di `raw/`, lalu `photos.py key J --product product-a --photo 05`, `photos.py qc J`, `confirm-photo.mjs J product-a 05` |
+| Ada rona hijau pada produk | `photos.py clean J --product product-a --photo 05`, `photos.py qc J`, lalu `confirm-photo.mjs` lagi |
 | Tampilan kurang cocok | `pick-look.mjs J --reroll` |
 | Satu kalimat berubah | Ubah `say`, validasi, preview gambar dan persetujuan, lalu `voice.mjs J`. Kalimat lain tidak dibuat ulang |
 | Suara putus di tengah | Jalankan `voice.mjs J` lagi. Bagian yang selesai dilanjutkan, suara lama tetap utuh sampai semuanya lengkap |
@@ -100,6 +103,8 @@ Slot foto tampil sebagai kotak bertulisan nama foto. Lembar ini tidak bisa diset
 | `satuan salah: "8 watt"` | Angkanya ada di bukti, tetapi untuk hal lain |
 | `klaim mutlak "pasti"` | Hapus kata mutlaknya |
 | `persetujuan kedaluwarsa, berubah: ...` | Aset yang disebut berubah sejak disetujui. Buat preview lagi |
+| `Pasangannya harus sepose` | Foto kiri dan kanan beda sudut. Lihat [cara memasangkan foto](panduan/format-belah.md) |
+| `hanya membahas satu sisi` | Judul kedua adegan dalam satu topik belum sama, atau salah satu adegannya belum ada |
 | `belum dibandingkan` | Jalankan `confirm-photo.mjs` setelah melihat foto dan foto aslinya berdampingan |
 | `memakai perkiraan waktu` | Tonton preview video, lalu `voice.mjs J --sync-checked` bila subtitlenya pas. Berlaku untuk rekaman sendiri |
 | `Aset berubah selama render` | Ada berkas yang diganti saat render berjalan. Hasilnya dibuang, ulangi rendernya |
