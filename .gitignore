@@ -1,0 +1,10 @@
+node_modules/
+job/
+**/pratinjau/
+**/audio/
+video.mp4
+laporan.json
+*.zip
+__pycache__/
+.DS_Store
+Thumbs.db

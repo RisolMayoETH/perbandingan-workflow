@@ -1,0 +1,12 @@
+{
+  "name": "timbang-produk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test uji/uji.test.mjs",
+    "contoh": "node scripts/render.mjs contoh/kipas"
+  },
+  "dependencies": { "playwright-core": "^1.50.0" }
+}

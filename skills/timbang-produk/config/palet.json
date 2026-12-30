@@ -1,0 +1,10 @@
+{
+  "mangga-tosca":   {"a":"#FFC94D","b":"#5CCDBD","tinta":"#1F2A33","krem":"#FFF6E3","aksen":"#E4572E","sorot":"#FFD84D"},
+  "jambu-mint":     {"a":"#FFA9B4","b":"#A5E2C2","tinta":"#3A1730","krem":"#FFF7F2","aksen":"#7A3BA6","sorot":"#FFE06B"},
+  "senja":          {"a":"#FFB98F","b":"#A9CDF0","tinta":"#23204A","krem":"#FFF5EA","aksen":"#E8484F","sorot":"#FFDB5C"},
+  "lemon-lilac":    {"a":"#F7E36A","b":"#CBB2F2","tinta":"#2B1D4F","krem":"#FFFBEA","aksen":"#F0563A","sorot":"#FFE45C"},
+  "pandan":         {"a":"#F5E2BC","b":"#9BD48D","tinta":"#1C3A2B","krem":"#FFFAEE","aksen":"#DC4F38","sorot":"#FFDD55"},
+  "stroberi-susu":  {"a":"#FFE3DC","b":"#F79A98","tinta":"#3B1420","krem":"#FFFAF6","aksen":"#23786F","sorot":"#FFD95E"},
+  "jeruk-perak":    {"a":"#D9DEE3","b":"#FFAE5C","tinta":"#20262E","krem":"#FFFFFF","aksen":"#2F63C9","sorot":"#FFD54F"},
+  "apel-anggur":    {"a":"#CFE58A","b":"#D7A9DE","tinta":"#32204A","krem":"#FCFBEF","aksen":"#D9433F","sorot":"#FFE066"}
+}
