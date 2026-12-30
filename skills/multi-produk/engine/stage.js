@@ -30,6 +30,11 @@ async function loadPhoto(id, src, meta) {
 /** Letak setiap produk. Semua produk mendapat luas yang sama. */
 function slots(layout, n, points, arr) {
   // Tiga style punya susunan sendiri supaya video tidak terasa memakai cetakan yang sama.
+  // Dua produk yang melebar (sepatu, tas tidur) disusun atas bawah supaya tidak mengecil.
+  if (arr === "wide" && n === 2) {
+    if (["compare", "recommend"].includes(layout)) return [0, 1].map(i => ({ x: 335, base: i ? 1150 : 790, w: 430, h: 300, tag: { x: 580, y: (i ? 1150 : 790) - 190, w: 370, left: true } }));
+    const c = layout === "cta"; return [0, 1].map(i => ({ x: CX + (i ? 75 : -75), base: i ? (c ? 1050 : 1160) : c ? 740 : 790, w: 560, h: c ? 225 : 285, tag: { x: CX + (i ? 75 : -75) - 200, y: (i ? (c ? 1050 : 1160) : c ? 740 : 790) + 16, w: 400 } }));
+  }
   if (arr === "rows" && n === 2 && ["compare", "recommend"].includes(layout)) return [0, 1].map(i => ({ x: 300, base: i ? 1168 : 812, w: 320, h: 312, tag: { x: 500, y: (i ? 1168 : 812) - 246, w: 440, left: true } }));
   if (arr === "stagger" && n === 2 && ["opening", "closing"].includes(layout)) return [-1, 1].map(d => ({ x: CX + d * 212, base: d < 0 ? 1022 : 1142, w: 398, h: 466, tag: { x: CX + d * 212 - 200, y: (d < 0 ? 1022 : 1142) + 24, w: 400 } }));
   const cols = n === 2 ? [-217, 217] : [-298, 0, 298];
@@ -58,7 +63,7 @@ function plateColor(edges) {
   return c.map(x => [x, Math.min(...edges.map(e => ratio(e, x)))]).sort((a, b) => (b[1] >= 1.8) - (a[1] >= 1.8) || (b[1] >= 1.8 ? c.indexOf(a[0]) - c.indexOf(b[0]) : b[1] - a[1]))[0][0];
 }
 function build(s, i, line, data) {
-  const root = el("scene", $("#scenes")), actors = el("layer" + (s.layout === "detail" && !s.shots?.some(x => x.footage) ? " clip" : ""), root), n = s.products.length; let sl = slots(s.layout, n, !!s.points?.length, st.arr), low = st.arr === "low" && ["opening", "hero"].includes(s.layout) && !s.points?.length && !s.measure && !s.callouts?.length && !s.button && n < 4 ? 190 : 0, tall = n === 1 && s.measure && s.measure.axis !== "width", dur = line.speechEnd - line.start, sc = { s, line, root, i };
+  const root = el("scene", $("#scenes")), actors = el("layer" + (s.layout === "detail" && !s.shots?.some(x => x.footage) ? " clip" : ""), root), n = s.products.length; const shown = (s.shots ?? []).filter(x => !x.footage).map(x => photos[x.product + "/" + x.photo]), wide = n === 2 && shown.length > 1 && shown.every(f => f && !f.missing && f.box.w * f.w > f.box.h * f.h * 1.12); let sl = slots(s.layout, n, !!s.points?.length, wide ? "wide" : st.arr), low = st.arr === "low" && ["opening", "hero"].includes(s.layout) && !s.points?.length && !s.measure && !s.callouts?.length && !s.button && n < 4 ? 190 : 0, tall = n === 1 && s.measure && s.measure.axis !== "width", dur = line.speechEnd - line.start, sc = { s, line, root, i };
   if (tall) sl[0] = { ...sl[0], x: sl[0].x - 95, w: Math.min(sl[0].w, 640) };
   if (low) sl = sl.map(b => ({ ...b, base: b.base - low, ...(b.tag ? { tag: { ...b.tag, y: b.tag.y - low } } : {}) }));
   const nm = id => ep.products.find(p => p.id === id).name;
