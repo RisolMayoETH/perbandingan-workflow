@@ -1,5 +1,0 @@
-numpy
-Pillow
-scipy
-# Hanya untuk suara gratis:
-edge-tts>=7.2.3
