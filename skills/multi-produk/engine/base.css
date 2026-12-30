@@ -1,0 +1,34 @@
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Jakarta;src:url(fonts/PlusJakartaSans.ttf);font-weight:200 800}
+@font-face{font-family:InstrumentIt;src:url(fonts/InstrumentSerif-Italic.ttf)}
+@font-face{font-family:Outfit;src:url(fonts/Outfit.ttf);font-weight:100 900}
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf);font-weight:400 700}
+@font-face{font-family:Bricolage;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800}
+@font-face{font-family:Grotesk;src:url(fonts/SpaceGrotesk.ttf);font-weight:300 700}
+@font-face{font-family:GelasioIt;src:url(fonts/Gelasio-Italic.ttf);font-weight:400 700}
+@font-face{font-family:Arimo;src:url(fonts/Arimo.ttf);font-weight:400 700}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Jakarta,sans-serif}
+#bg,#scenes,#wipe,#caps,.scene,.layer{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#wipe{overflow:hidden}
+#sim{position:absolute;top:96px;width:1050px;text-align:center;font:600 24px Jakarta;color:var(--muted)}
+.layer.clip{-webkit-mask:linear-gradient(transparent 470px,#000 530px,#000 1170px,transparent 1240px)}
+.actor,.plate,.shade,.tag,.ring{position:absolute;left:0;top:0}
+.actor{width:0;height:0;transform-origin:0 0}
+.actor img,.actor .slot{position:absolute;display:block;max-width:none}
+.slot{border:5px dashed var(--muted);border-radius:18px;background:color-mix(in srgb,var(--bg) 70%,var(--muted));color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font:600 30px/1.35 Jakarta;padding:18px;overflow-wrap:anywhere}
+.slot b{font-size:44px}
+.shade{border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--ink) 42%,transparent),transparent)}
+.head{position:absolute;left:135px;width:780px;display:flex;flex-direction:column}
+.head .t{text-wrap:balance}
+.head .t span{display:inline}
+.pts{position:absolute}
+.cta{position:absolute;left:135px;width:780px;height:96px;top:1150px;display:flex;align-items:center;justify-content:center;gap:16px;background:var(--cta);color:var(--onCta);white-space:nowrap}
+.cta svg{width:44px;height:44px;flex:none}
+#caps .c{position:absolute;left:135px;width:780px;top:1290px;height:124px;display:flex;align-items:center;justify-content:center;text-align:center}
+#caps .c div{text-wrap:balance}
+#caps span{display:inline-block;margin:0 .13em;paint-order:stroke;-webkit-text-stroke:9px var(--bg);stroke-linejoin:round}
+svg.over{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+.tag{white-space:nowrap}
+.foot{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}

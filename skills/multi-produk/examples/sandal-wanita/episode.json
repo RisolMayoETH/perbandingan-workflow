@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 2,
+  "simulation": true,
+  "slug": "sandal-wanita",
+  "platform": "shopee",
+  "mode": "same-category",
+  "duration": "quick",
+  "story": "buyer-scenario",
+  "question": "Sandal wanita mana yang pas untuk cara pakaiku sehari-hari?",
+  "products": [
+    {
+      "id": "product-a",
+      "name": "Sandal perekat",
+      "fullName": "Sandal wanita tali lebar perekat (simulasi)",
+      "kind": "sandal",
+      "brand": "Merek Contoh C",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-a/01.jpg",
+        "ref/product-a/02.jpg",
+        "ref/product-a/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Tali perekat"
+      ],
+      "benefits": [
+        "Lebar tali bisa diatur"
+      ],
+      "limitations": [
+        "Harus direkatkan dulu setiap dipakai"
+      ],
+      "audience": [
+        "Yang ingin tali bisa disetel"
+      ],
+      "category": "alas-kaki",
+      "color": "#C9A27E",
+      "identity": {
+        "shape": "flat sandal with one wide strap",
+        "proportion": "low sole",
+        "color": "tan",
+        "material": "synthetic upper and rubber sole",
+        "texture": "soft matte",
+        "logo": "tidak ada",
+        "componentCount": "one pair, one strap each",
+        "buttons": "tidak ada",
+        "joints": "strap folds back on itself",
+        "dimensions": "sole 2 cm",
+        "signature": "wide strap with hook-and-loop",
+        "configurations": "strap open or closed"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-a/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-a/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-a/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-a/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the heel and strap attachment",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-a/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the wide adjustable hook-and-loop strap faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-a/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the footbed from above faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-a/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the pair with the strap opened",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-a/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": [],
+      "pieces": 2
+    },
+    {
+      "id": "product-b",
+      "name": "Sandal selop",
+      "fullName": "Sandal selop wanita hak rendah (simulasi)",
+      "kind": "sandal",
+      "brand": "Merek Contoh D",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-b/01.jpg",
+        "ref/product-b/02.jpg",
+        "ref/product-b/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Model selop"
+      ],
+      "benefits": [
+        "Dipakai tanpa mengatur tali"
+      ],
+      "limitations": [
+        "Talinya tidak bisa disetel"
+      ],
+      "audience": [
+        "Yang sering copot pasang sandal"
+      ],
+      "category": "alas-kaki",
+      "color": "#7A4B52",
+      "identity": {
+        "shape": "slip-on sandal with a crossed band",
+        "proportion": "low block heel",
+        "color": "burgundy",
+        "material": "synthetic upper and rubber sole",
+        "texture": "smooth",
+        "logo": "tidak ada",
+        "componentCount": "one pair, two crossed bands each",
+        "buttons": "tidak ada",
+        "joints": "bands enter the sole at the sides",
+        "dimensions": "heel 5 cm",
+        "signature": "crossed band and block heel",
+        "configurations": "one configuration"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-b/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-b/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-b/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-b/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the heel and strap attachment",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-b/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the crossed upper band faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-b/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the block heel from the side faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-b/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the pair seen from above",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-b/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": [],
+      "pieces": 2
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a1",
+      "productId": "product-a",
+      "type": "listing",
+      "attribute": "fastening",
+      "value": "perekat",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "tali",
+        "disetel",
+        "diatur",
+        "atur"
+      ]
+    },
+    {
+      "id": "b1",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "fastening",
+      "value": "selop",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "copot",
+        "pasang",
+        "langsung",
+        "tali",
+        "disetel",
+        "masuk"
+      ]
+    },
+    {
+      "id": "b2",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "heel_height",
+      "value": 5,
+      "unit": "cm",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "hak"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Sehari copot sandal berapa kali?",
+      "visual": "Dua pasang sandal bersisian",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 5,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 4,
+        "evidence": 4,
+        "loop": 5,
+        "benefit": 5
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "loop": "Kenapa seringnya copot sandal menentukan pilihan?",
+      "answeredIn": "pilih",
+      "answer": "Sering copot, selop. Mau talinya pas, perekat",
+      "angle": "hitung kebiasaan"
+    },
+    {
+      "text": "Baru sampai teras, eh harus buka perekat dulu.",
+      "visual": "Tali perekat terbuka",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 3
+      },
+      "evidence": [
+        "a1"
+      ],
+      "angle": "momen repot"
+    },
+    {
+      "text": "Talinya mau bisa disetel, atau tinggal masuk?",
+      "visual": "Perekat dan selop dari dekat",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 4,
+        "benefit": 3
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "pilihan cepat"
+    },
+    {
+      "text": "Haknya 5 senti. Buat jalan seharian, kamu oke?",
+      "visual": "Hak selop dari samping",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "b2"
+      ],
+      "angle": "tinggi hak"
+    },
+    {
+      "text": "Sebelum lihat modelnya, lihat cara masukin kakinya.",
+      "visual": "Dua sandal dari atas",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 3,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "urutan cek"
+    }
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "id": "buka",
+      "layout": "opening",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Sehari copot sandal berapa kali?",
+      "title": "Hitung copotnya",
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "01",
+          "motion": "rise"
+        },
+        {
+          "product": "product-b",
+          "photo": "01",
+          "motion": "rise"
+        }
+      ]
+    },
+    {
+      "id": "perekat",
+      "layout": "feature",
+      "products": [
+        "product-a"
+      ],
+      "say": "Perekatnya bisa disetel, tapi direkatin dulu.",
+      "title": "Disetel dulu, baru jalan",
+      "callouts": [
+        {
+          "text": "Perekat",
+          "focus": [
+            0.5,
+            0.42
+          ],
+          "at": "perekat"
+        }
+      ],
+      "evidence": [
+        "a1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "05",
+          "motion": "push-in"
+        }
+      ]
+    },
+    {
+      "id": "selop",
+      "layout": "feature",
+      "products": [
+        "product-b"
+      ],
+      "say": "Selop tinggal masuk, talinya nggak bisa disetel.",
+      "title": "Tinggal masuk, hak 5 cm",
+      "evidence": [
+        "b1",
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "04",
+          "motion": "slide"
+        }
+      ]
+    },
+    {
+      "id": "pilih",
+      "layout": "recommend",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Sering copot, ya selop. Mau talinya pas, perekat.",
+      "title": "Ikuti kebiasaanmu",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "Mau talinya pas",
+          "at": "Mau"
+        },
+        {
+          "product": "product-b",
+          "text": "Sering copot",
+          "at": "Sering"
+        }
+      ],
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "03",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-b",
+          "photo": "03",
+          "motion": "rack-focus"
+        }
+      ],
+      "bridge": "Selop dipakai tanpa merekatkan tali, jadi cocok untuk yang sering copot"
+    },
+    {
+      "id": "cek",
+      "layout": "cta",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Cek ukuran di keranjang bawah.",
+      "title": "Ukur kakimu dulu",
+      "button": "Cek panduan ukuran",
+      "evidence": [],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "08",
+          "motion": "pull-out"
+        },
+        {
+          "product": "product-b",
+          "photo": "08",
+          "motion": "pull-out"
+        }
+      ]
+    }
+  ],
+  "look": {
+    "style": 6,
+    "palette": "dusty-rose",
+    "by": "pick-look"
+  }
+}

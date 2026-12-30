@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 2,
+  "simulation": true,
+  "slug": "kipas-dua-merek",
+  "platform": "shopee",
+  "mode": "same-category",
+  "duration": "standard",
+  "story": "myth-reality",
+  "question": "Kalau mau beli kipas, apakah jumlah bilah cukup untuk menentukan pilihan?",
+  "myth": {
+    "assumption": "Bilah lebih banyak pasti lebih kencang",
+    "reality": "Jumlah bilah saja belum tentu menentukan kencangnya angin",
+    "evidence": [
+      "a1",
+      "b1"
+    ]
+  },
+  "products": [
+    {
+      "id": "product-a",
+      "name": "Kipas Merek A",
+      "fullName": "Kipas berdiri Merek Contoh A 8 bilah (simulasi)",
+      "kind": "kipas",
+      "brand": "Merek Contoh A",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-a/01.jpg",
+        "ref/product-a/02.jpg",
+        "ref/product-a/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Remote"
+      ],
+      "benefits": [
+        "Bisa diatur dari kasur"
+      ],
+      "limitations": [
+        "Remote perlu baterai dan bisa keselip"
+      ],
+      "audience": [
+        "Yang sering mengatur kipas dari kasur"
+      ],
+      "category": "kipas",
+      "color": "#E9ECEE",
+      "identity": {
+        "shape": "round fan head, thin pole, round base",
+        "proportion": "tall and slim",
+        "color": "white with light gray blades",
+        "material": "plastic and metal grille",
+        "texture": "satin",
+        "logo": "small wordmark on the hub",
+        "componentCount": "eight blades, one pole, one base, one remote",
+        "buttons": "touch buttons on the base",
+        "joints": "pole meets base with a round collar",
+        "dimensions": "tidak terlihat",
+        "signature": "eight blades",
+        "configurations": "one standing position"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-a/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-a/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-a/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-a/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the motor housing and cable exit",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-a/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the eight-blade fan head faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-a/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the remote control sensor area on the base faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-a/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the fan at its full documented standing height",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-a/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-b",
+      "name": "Kipas Merek B",
+      "fullName": "Kipas berdiri Merek Contoh B 3 bilah (simulasi)",
+      "kind": "kipas",
+      "brand": "Merek Contoh B",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-b/01.jpg",
+        "ref/product-b/02.jpg",
+        "ref/product-b/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Tombol fisik"
+      ],
+      "benefits": [
+        "Tidak perlu remote"
+      ],
+      "limitations": [
+        "Nggak ada remote, harus disamperin"
+      ],
+      "audience": [
+        "Yang ingin kontrol sederhana"
+      ],
+      "category": "kipas",
+      "color": "#2F3B45",
+      "identity": {
+        "shape": "round fan head, thick pole, square base",
+        "proportion": "tall with a wide base",
+        "color": "black with blue blades",
+        "material": "plastic and metal grille",
+        "texture": "glossy blades, matte body",
+        "logo": "round badge on the hub",
+        "componentCount": "three blades, one pole, one base",
+        "buttons": "four push buttons on the pole",
+        "joints": "pole clamp below the head",
+        "dimensions": "tidak terlihat",
+        "signature": "blue blades",
+        "configurations": "one standing position"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-b/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-b/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-b/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-b/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the motor housing and cable exit",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-b/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the three-blade fan head faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-b/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the row of physical push buttons faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-b/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the fan at its full documented standing height",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-b/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a1",
+      "productId": "product-a",
+      "type": "photo",
+      "attribute": "blade_count",
+      "value": 8,
+      "unit": "bilah",
+      "source": "ref/product-a/01.jpg",
+      "verified": true
+    },
+    {
+      "id": "a2",
+      "productId": "product-a",
+      "type": "listing",
+      "attribute": "control",
+      "value": "remote",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "kontrol",
+        "kasur",
+        "jauh",
+        "diatur"
+      ]
+    },
+    {
+      "id": "b1",
+      "productId": "product-b",
+      "type": "photo",
+      "attribute": "blade_count",
+      "value": 3,
+      "unit": "bilah",
+      "source": "ref/product-b/01.jpg",
+      "verified": true
+    },
+    {
+      "id": "b2",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "control",
+      "value": "tombol",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "kontrol",
+        "tekan",
+        "diatur"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Kipas delapan bilah, berarti lebih kencang?",
+      "visual": "Kepala kipas delapan bilah, lalu tiga bilah masuk",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 5,
+        "clarity": 5,
+        "visual": 5,
+        "holding": 4,
+        "evidence": 5,
+        "loop": 5,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "loop": "Apakah bilah banyak berarti lebih kencang, dan kalau bukan, lihat apa?",
+      "answeredIn": "jawab",
+      "answer": "Bukan soal bilah. Malas bangun, remote. Malas nyari remote, tombol",
+      "angle": "mitos bilah"
+    },
+    {
+      "text": "Udah rebahan, kipasnya mau dikecilin. Bangun atau ambil remote?",
+      "visual": "Remote di dekat kipas",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 4,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 3
+      },
+      "evidence": [
+        "a2"
+      ],
+      "angle": "momen rebahan"
+    },
+    {
+      "text": "Kamu tipe malas bangun, atau malas nyari remote?",
+      "visual": "Remote dan deretan tombol",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 4,
+        "benefit": 4
+      },
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "angle": "cek diri"
+    },
+    {
+      "text": "Sebelum hitung bilahnya, cari dulu tombolnya di mana.",
+      "visual": "Deretan tombol dari dekat",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 5,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "b2"
+      ],
+      "angle": "urutan cek"
+    },
+    {
+      "text": "Dari foto kipas, yang bisa kamu hitung cuma bilahnya.",
+      "visual": "Bilah dihitung satu per satu",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 3,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "batas foto"
+    }
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "id": "buka",
+      "layout": "opening",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Kipas delapan bilah, berarti lebih kencang?",
+      "title": "8 bilah, berarti kencang?",
+      "eyebrow": "Mitos kipas",
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "01",
+          "motion": "slide"
+        },
+        {
+          "product": "product-b",
+          "photo": "01",
+          "motion": "slide"
+        }
+      ]
+    },
+    {
+      "id": "bilah",
+      "layout": "compare",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Belum tentu. Delapan atau tiga, jumlah bilah saja nggak menentukan.",
+      "title": "Bilah banyak bukan patokan",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "8 bilah",
+          "at": "delapan",
+          "evidence": [
+            "a1"
+          ]
+        },
+        {
+          "product": "product-b",
+          "text": "3 bilah",
+          "at": "tiga",
+          "evidence": [
+            "b1"
+          ]
+        }
+      ],
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "05",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-b",
+          "photo": "05",
+          "motion": "rack-focus"
+        }
+      ],
+      "eyebrow": "Faktanya"
+    },
+    {
+      "id": "remote",
+      "layout": "detail",
+      "products": [
+        "product-a"
+      ],
+      "evidence": [
+        "a2"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "06",
+          "motion": "push-in"
+        }
+      ],
+      "say": "Ini pakai remote. Bisa dari kasur, asal nggak keselip.",
+      "title": "Diatur dari kasur"
+    },
+    {
+      "id": "tombol",
+      "layout": "detail",
+      "products": [
+        "product-b"
+      ],
+      "evidence": [
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "06",
+          "motion": "detail-zoom",
+          "focus": [
+            0.5,
+            0.6
+          ],
+          "zoom": 1.6
+        }
+      ],
+      "say": "Ini tombol. Nggak ada remote, jadi harus disamperin.",
+      "title": "Tekan langsung di kipasnya"
+    },
+    {
+      "id": "jawab",
+      "layout": "recommend",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Jadi bukan soal bilah. Malas bangun, pakai remote. Malas nyarinya, pakai tombol.",
+      "title": "Kamu malas yang mana?",
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "08",
+          "motion": "pan"
+        },
+        {
+          "product": "product-b",
+          "photo": "08",
+          "motion": "pan"
+        }
+      ],
+      "points": [
+        {
+          "product": "product-a",
+          "text": "Malas bangun",
+          "at": "Malas bangun"
+        },
+        {
+          "product": "product-b",
+          "text": "Malas nyari remote",
+          "at": "Malas nyarinya"
+        }
+      ],
+      "bridge": "Remote dipakai dari kasur tanpa bangun, tombol menempel di kipas jadi tidak perlu dicari"
+    },
+    {
+      "id": "cek",
+      "layout": "cta",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Cek foto kontrolnya di keranjang bawah.",
+      "title": "Remote atau tombol?",
+      "button": "Cek kontrolnya",
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "03",
+          "motion": "bounce"
+        },
+        {
+          "product": "product-b",
+          "photo": "03",
+          "motion": "bounce"
+        }
+      ]
+    }
+  ],
+  "look": {
+    "style": 4,
+    "palette": "butter-teal",
+    "by": "pick-look"
+  }
+}

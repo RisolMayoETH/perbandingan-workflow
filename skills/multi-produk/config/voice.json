@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "calm": { "stability": 0.42, "similarity_boost": 0.8, "speed": 1.05, "rate": "+6%", "pitch": "+1Hz" },
+    "warm": { "stability": 0.34, "similarity_boost": 0.78, "speed": 1.08, "rate": "+10%", "pitch": "+3Hz" },
+    "warm_feminine": { "stability": 0.36, "similarity_boost": 0.78, "speed": 1.07, "rate": "+8%", "pitch": "+2Hz" },
+    "energetic": { "stability": 0.28, "similarity_boost": 0.78, "speed": 1.12, "rate": "+12%", "pitch": "+4Hz" },
+    "crisp": { "stability": 0.38, "similarity_boost": 0.78, "speed": 1.08, "rate": "+10%", "pitch": "+2Hz" }
+  },
+  "elevenlabs": { "voice": "zjmMdjff4JG35O3EQJBV", "model": "eleven_v4" },
+  "edge": { "voice": "id-ID-GadisNeural" }
+}

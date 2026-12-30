@@ -1,0 +1,33 @@
+{
+  "question": "Bagian mana dari tas selempang yang harus dilihat sebelum memilih?",
+  "products": {
+    "product-a": {
+      "function": "Membawa barang kecil saat bepergian",
+      "problem": "Takut barang jatuh dari tas",
+      "usefulFeatures": "Resleting sepanjang bukaan",
+      "howToUse": "Tarik resleting lalu ambil barang",
+      "difference": "Penutupnya resleting penuh",
+      "limitations": "Harus ditarik dulu setiap dibuka",
+      "bestFor": "Orang yang ingin isi tas tertutup",
+      "situation": "Naik angkutan umum atau tempat ramai",
+      "checkBeforeBuying": "Ukuran bagian dalam dan ukuran ponsel",
+      "unknown": "Berat tas dan jenis bahannya",
+      "visualDetails": "Resleting dan tiga ruang",
+      "reasonToLook": "Bagian dalamnya terbagi"
+    },
+    "product-b": {
+      "function": "Membawa barang kecil saat bepergian",
+      "problem": "Repot buka tas saat butuh barang cepat",
+      "usefulFeatures": "Penutup magnet di bagian depan",
+      "howToUse": "Angkat penutup lalu ambil barang",
+      "difference": "Penutupnya magnet dengan lidah depan",
+      "limitations": "Ada celah di sisi penutup",
+      "bestFor": "Orang yang sering ambil kartu atau ponsel",
+      "situation": "Belanja atau naik transportasi dengan kartu",
+      "checkBeforeBuying": "Ukuran bagian dalam dan celah samping",
+      "unknown": "Kekuatan magnetnya",
+      "visualDetails": "Lidah penutup dan celah samping",
+      "reasonToLook": "Cepat dibuka"
+    }
+  }
+}

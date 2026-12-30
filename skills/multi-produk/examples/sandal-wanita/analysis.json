@@ -1,0 +1,33 @@
+{
+  "question": "Sandal wanita mana yang pas untuk cara pakaiku sehari-hari?",
+  "products": {
+    "product-a": {
+      "function": "Alas kaki untuk dipakai harian",
+      "problem": "Tali sandal sering terasa longgar",
+      "usefulFeatures": "Tali perekat yang bisa disetel",
+      "howToUse": "Buka perekat, masukkan kaki, rekatkan",
+      "difference": "Lebar talinya bisa diatur",
+      "limitations": "Harus direkatkan dulu setiap dipakai",
+      "bestFor": "Orang yang ingin tali disesuaikan",
+      "situation": "Dipakai keluar rumah seharian",
+      "checkBeforeBuying": "Panduan ukuran dari penjual",
+      "unknown": "Rasa di kaki setelah lama dipakai",
+      "visualDetails": "Tali yang terbuka dan tertutup",
+      "reasonToLook": "Tali bisa disesuaikan"
+    },
+    "product-b": {
+      "function": "Alas kaki untuk dipakai harian",
+      "problem": "Malas mengatur tali tiap mau keluar",
+      "usefulFeatures": "Model selop tanpa perekat",
+      "howToUse": "Masukkan kaki langsung",
+      "difference": "Tidak ada tali yang harus dipasang",
+      "limitations": "Talinya tidak bisa disetel",
+      "bestFor": "Orang yang sering copot pasang",
+      "situation": "Keluar masuk rumah atau musala",
+      "checkBeforeBuying": "Panduan ukuran dan tinggi hak",
+      "unknown": "Rasa di kaki setelah lama dipakai",
+      "visualDetails": "Pita silang dan hak samping",
+      "reasonToLook": "Praktis dipakai cepat"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "question": "Kalau mau beli kipas, apakah jumlah bilah cukup untuk menentukan pilihan?",
+  "products": {
+    "product-a": {
+      "function": "Mengalirkan angin di kamar atau ruang tamu",
+      "problem": "Malas bangun untuk mengatur kipas",
+      "usefulFeatures": "Remote untuk mengubah kecepatan",
+      "howToUse": "Tekan tombol di remote atau di alas",
+      "difference": "Kontrolnya bisa dari jauh",
+      "limitations": "Remote perlu baterai dan bisa keselip",
+      "bestFor": "Orang yang mengatur kipas dari kasur",
+      "situation": "Malam hari saat sudah berbaring",
+      "checkBeforeBuying": "Jenis baterai remote",
+      "unknown": "Kekuatan angin dibanding model lain",
+      "visualDetails": "Jumlah bilah dan letak tombol",
+      "reasonToLook": "Nyaman diatur tanpa bangun"
+    },
+    "product-b": {
+      "function": "Mengalirkan angin di kamar atau ruang tamu",
+      "problem": "Ingin kipas yang langsung bisa dipakai siapa saja",
+      "usefulFeatures": "Tombol besar di tiang",
+      "howToUse": "Tekan tombol kecepatan di tiang",
+      "difference": "Kontrolnya tombol fisik",
+      "limitations": "Nggak ada remote, harus disamperin",
+      "bestFor": "Keluarga dengan orang tua atau anak",
+      "situation": "Dipakai bergantian di ruang keluarga",
+      "checkBeforeBuying": "Tinggi tombol dari lantai",
+      "unknown": "Kekuatan angin dibanding model lain",
+      "visualDetails": "Jumlah bilah dan deretan tombol",
+      "reasonToLook": "Kontrol yang mudah dikenali"
+    }
+  }
+}

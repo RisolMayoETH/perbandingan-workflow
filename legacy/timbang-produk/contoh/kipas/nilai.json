@@ -1,0 +1,66 @@
+{
+  "alasan_tonton": {
+    "nilai": "kuat",
+    "alasan": "Banyak yang ragu apakah kipas 3 in 1 sepadan dengan yang biasa."
+  },
+  "tonton_habis": {
+    "nilai": "kuat",
+    "alasan": "Skor timbangan berubah tiap ronde dan baru seimbang di akhir."
+  },
+  "tiga_detik": {
+    "nilai": "kuat",
+    "alasan": "Dua kipas jatuh ke tangan Timbi sambil bertanya apakah perlu."
+  },
+  "beda": {
+    "nilai": "kuat",
+    "alasan": "Maskotnya menjadi timbangan dan produk biasa bisa menang."
+  },
+  "relevan": {
+    "nilai": "kuat",
+    "alasan": "Kipas dipakai harian dan sering dipindah antar ruangan."
+  },
+  "penasaran": {
+    "nilai": "kuat",
+    "alasan": "Ronde terakhir membuka kekurangan yang jarang dibahas."
+  },
+  "membosankan": {
+    "nilai": "kuat",
+    "alasan": "Setiap baris mengubah gambar, tidak ada daftar fitur panjang."
+  },
+  "akhir_tertebak": {
+    "nilai": "kuat",
+    "alasan": "Hasil akhirnya seimbang, bukan kemenangan produk mahal."
+  },
+  "akhir_puas": {
+    "nilai": "kuat",
+    "alasan": "Penonton tahu persis kapan memilih yang mana."
+  },
+  "mudah_paham": {
+    "nilai": "kuat",
+    "alasan": "Satu ronde satu pertanyaan, dua bukti, satu hasil."
+  },
+  "visual": {
+    "nilai": "kuat",
+    "alasan": "Jumlah bilah dan tiang ditunjuk langsung di gambar."
+  },
+  "manfaat": {
+    "nilai": "kuat",
+    "alasan": "Tahu bahwa bilah banyak belum tentu lebih kencang."
+  },
+  "aksi": {
+    "nilai": "kuat",
+    "alasan": "Bisa dikirim ke orang rumah yang sedang memilih kipas."
+  },
+  "ikuti": {
+    "nilai": "kuat",
+    "alasan": "Format timbangan bisa dipakai untuk barang lain."
+  },
+  "tonton_sendiri": {
+    "nilai": "kuat",
+    "alasan": "Ya, karena jawabannya jelas dan tidak berjualan terus."
+  },
+  "ingat": {
+    "nilai": "kuat",
+    "alasan": "Kipas biasa menang soal praktis, 3 in 1 soal fleksibel."
+  }
+}

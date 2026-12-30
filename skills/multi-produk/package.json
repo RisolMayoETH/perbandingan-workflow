@@ -1,0 +1,16 @@
+{
+  "name": "multi-produk",
+  "version": "2.0.0-rc.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2 tests/rules.test.mjs tests/pipeline.test.mjs",
+    "contoh": "node scripts/render.mjs examples/kipas-biasa-vs-3in1 --images --wireframe"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

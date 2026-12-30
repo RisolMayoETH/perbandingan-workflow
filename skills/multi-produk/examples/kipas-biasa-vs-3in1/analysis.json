@@ -1,0 +1,33 @@
+{
+  "question": "Kalau kipasnya cuma dipakai di kamar, perlu yang 3 in 1 atau cukup kipas berdiri?",
+  "products": {
+    "product-a": {
+      "function": "Mendinginkan badan dengan embusan angin",
+      "problem": "Kamar terasa gerah saat tidur",
+      "usefulFeatures": "Langsung dipakai tanpa mengubah susunan",
+      "howToUse": "Colok dan tekan tombol",
+      "difference": "Tingginya tetap, tidak perlu dilepas pasang",
+      "limitations": "Tidak bisa dijadikan kipas meja",
+      "bestFor": "Orang yang menaruh kipas di satu tempat",
+      "situation": "Kipas selalu di pojok kamar yang sama",
+      "checkBeforeBuying": "Tinggi kipas dibanding kasur",
+      "unknown": "Kekuatan angin dan dayanya",
+      "visualDetails": "Bentuk tiang tetap",
+      "reasonToLook": "Pilihan sederhana untuk satu tempat"
+    },
+    "product-b": {
+      "function": "Mendinginkan badan dengan embusan angin",
+      "problem": "Satu ruangan butuh kipas di meja dan di lantai",
+      "usefulFeatures": "Tiang yang bisa dilepas untuk mengubah tinggi",
+      "howToUse": "Putar sambungan tiang, lepas, lalu pasang lagi",
+      "difference": "Tingginya bisa diubah, kipas berdiri tidak",
+      "limitations": "Ganti tinggi perlu lepas pasang tiang",
+      "bestFor": "Orang yang sering memindahkan kipas",
+      "situation": "Siang di meja kerja, malam di lantai",
+      "checkBeforeBuying": "Tinggi tiang di setiap posisi",
+      "unknown": "Kekuatan angin dan tingkat suaranya",
+      "visualDetails": "Sambungan tiang dan tiga posisi tinggi",
+      "reasonToLook": "Satu barang untuk dua tempat"
+    }
+  }
+}

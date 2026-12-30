@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 2,
+  "simulation": true,
+  "slug": "lampu-kamar",
+  "platform": "shopee",
+  "mode": "needs",
+  "duration": "detailed",
+  "story": "one-problem-many-solutions",
+  "question": "Lampu tambahan apa yang pas untuk kebiasaanku di kamar?",
+  "products": [
+    {
+      "id": "product-a",
+      "name": "Lampu jepit",
+      "fullName": "Lampu baca jepit leher lentur (simulasi)",
+      "kind": "lampu",
+      "brand": "Merek Contoh H",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-a/01.jpg",
+        "ref/product-a/02.jpg",
+        "ref/product-a/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Penjepit"
+      ],
+      "benefits": [
+        "Dipasang di kepala kasur"
+      ],
+      "limitations": [
+        "Butuh pinggiran untuk dijepit"
+      ],
+      "audience": [
+        "Yang membaca di kasur"
+      ],
+      "category": "lampu",
+      "color": "#2E3238",
+      "identity": {
+        "shape": "small lamp head on a flexible neck with a clamp",
+        "proportion": "long neck, small head",
+        "color": "black",
+        "material": "metal neck and plastic head",
+        "texture": "matte",
+        "logo": "tidak ada",
+        "componentCount": "one head, one neck, one clamp",
+        "buttons": "one button on the head",
+        "joints": "neck enters the clamp",
+        "dimensions": "tidak terlihat",
+        "signature": "spring clamp",
+        "configurations": "neck bent or straight"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-a/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-a/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-a/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-a/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the cable and back of the shade",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-a/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the switch or dimmer faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-a/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the joint and shade material faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-a/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the documented arm or shade position, lamp turned off",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-a/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-b",
+      "name": "Lampu meja",
+      "fullName": "Lampu tidur meja sentuh (simulasi)",
+      "kind": "lampu",
+      "brand": "Merek Contoh I",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-b/01.jpg",
+        "ref/product-b/02.jpg",
+        "ref/product-b/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Kontrol sentuh"
+      ],
+      "benefits": [
+        "Mudah dicari saat gelap"
+      ],
+      "limitations": [
+        "Butuh meja samping kasur"
+      ],
+      "audience": [
+        "Yang punya meja samping kasur"
+      ],
+      "category": "lampu",
+      "color": "#E8DCC8",
+      "identity": {
+        "shape": "short round table lamp",
+        "proportion": "wide shade on a short base",
+        "color": "cream",
+        "material": "fabric shade and wood base",
+        "texture": "woven",
+        "logo": "tidak ada",
+        "componentCount": "one shade, one base, one cable",
+        "buttons": "touch area on the base",
+        "joints": "shade sits on the base",
+        "dimensions": "tidak terlihat",
+        "signature": "fabric shade",
+        "configurations": "one configuration"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-b/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-b/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-b/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-b/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the cable and back of the shade",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-b/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the switch or dimmer faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-b/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the joint and shade material faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-b/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the documented arm or shade position, lamp turned off",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-b/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-c",
+      "name": "Lampu lantai",
+      "fullName": "Lampu lantai berdiri (simulasi)",
+      "kind": "lampu",
+      "brand": "Merek Contoh J",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-c/01.jpg",
+        "ref/product-c/02.jpg",
+        "ref/product-c/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Berdiri di lantai"
+      ],
+      "benefits": [
+        "Tidak butuh meja"
+      ],
+      "limitations": [
+        "Memakan tempat di lantai"
+      ],
+      "audience": [
+        "Yang punya pojok kosong"
+      ],
+      "category": "lampu",
+      "color": "#3A3F46",
+      "identity": {
+        "shape": "tall slim floor lamp",
+        "proportion": "very tall with a small round base",
+        "color": "black with white shade",
+        "material": "metal pole and fabric shade",
+        "texture": "matte",
+        "logo": "tidak ada",
+        "componentCount": "one shade, one pole, one base",
+        "buttons": "foot switch on the cable",
+        "joints": "pole screws into the base",
+        "dimensions": "height 150 cm",
+        "signature": "tall pole",
+        "configurations": "one configuration"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-c/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-c/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-c/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-c/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the cable and back of the shade",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-c/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the switch or dimmer faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-c/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the joint and shade material faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-c/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the documented arm or shade position, lamp turned off",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-c/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-d",
+      "name": "Lampu strip",
+      "fullName": "Lampu strip LED tempel (simulasi)",
+      "kind": "lampu",
+      "brand": "Merek Contoh K",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-d/01.jpg",
+        "ref/product-d/02.jpg",
+        "ref/product-d/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Perekat di belakang"
+      ],
+      "benefits": [
+        "Ditempel di belakang kepala kasur"
+      ],
+      "limitations": [
+        "Bekas perekat bisa tertinggal"
+      ],
+      "audience": [
+        "Yang mau cahaya tidak langsung"
+      ],
+      "category": "lampu-strip",
+      "color": "#5E8C6A",
+      "identity": {
+        "shape": "thin flexible light strip on a round reel",
+        "proportion": "long and flat",
+        "color": "white strip on a green reel",
+        "material": "flexible plastic",
+        "texture": "smooth",
+        "logo": "tidak ada",
+        "componentCount": "one strip, one reel, one adapter",
+        "buttons": "one inline button",
+        "joints": "strip connects to the adapter plug",
+        "dimensions": "length 5 m",
+        "signature": "green reel",
+        "configurations": "rolled on the reel"
+      },
+      "chroma": {
+        "key": "magenta",
+        "reason": "Produk bernuansa hijau"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-d/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-d/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-d/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-d/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the adhesive backing",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-d/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the row of LED chips on the strip faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-d/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the plug, controller or connector faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-d/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the strip loosely coiled so its full width is visible, lamp turned off",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-d/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a1",
+      "productId": "product-a",
+      "type": "listing",
+      "attribute": "mounting",
+      "value": "jepit",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "kasur",
+        "baca",
+        "membaca",
+        "penjepit"
+      ]
+    },
+    {
+      "id": "b1",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "control",
+      "value": "sentuh",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "alas",
+        "meja",
+        "samping",
+        "gelap"
+      ]
+    },
+    {
+      "id": "c1",
+      "productId": "product-c",
+      "type": "listing",
+      "attribute": "height",
+      "value": 150,
+      "unit": "cm",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "berdiri",
+        "lantai",
+        "pojok"
+      ]
+    },
+    {
+      "id": "d1",
+      "productId": "product-d",
+      "type": "listing",
+      "attribute": "length",
+      "value": 5,
+      "unit": "meter",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "tempel",
+        "ditempel",
+        "belakang",
+        "kasur"
+      ]
+    },
+    {
+      "id": "d2",
+      "productId": "product-d",
+      "type": "listing",
+      "attribute": "mounting",
+      "value": "tempel",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "perekat",
+        "belakang"
+      ]
+    },
+    {
+      "id": "d3",
+      "productId": "product-d",
+      "type": "listing",
+      "attribute": "adhesive_residue",
+      "value": "bekas perekat",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "tertinggal",
+        "dinding"
+      ],
+      "limitation": true
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Lampu kamar udah nyala, tapi masih ada yang gelap. Di sebelah mana?",
+      "visual": "Empat lampu di empat titik, semuanya mati",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 5,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 4,
+        "evidence": 5,
+        "loop": 4,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1",
+        "c1",
+        "d1"
+      ],
+      "loop": "Lampu mana yang cocok untuk titik gelap itu?",
+      "answeredIn": "pilih",
+      "answer": "Cari titik gelap yang paling ganggu, pilih lampu untuk tempat itu",
+      "angle": "titik gelap"
+    },
+    {
+      "text": "Masa tiap kebangun malam harus meraba cari sakelar?",
+      "visual": "Lampu meja dengan alas sentuh",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 5,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "b1"
+      ],
+      "angle": "momen kebangun"
+    },
+    {
+      "text": "Nggak punya meja samping kasur? Lampunya masih bisa dijepit.",
+      "visual": "Penjepit dari dekat",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 5,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1"
+      ],
+      "angle": "tanpa meja"
+    },
+    {
+      "text": "Lampu meja butuh satu hal yang sering kelupaan: mejanya.",
+      "visual": "Lampu meja sendirian",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 3
+      },
+      "evidence": [
+        "b1"
+      ],
+      "angle": "yang kelupaan"
+    },
+    {
+      "text": "Di kasur kamu ngapain: baca, nonton, atau langsung tidur?",
+      "visual": "Empat lampu bersisian",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 3,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "d1"
+      ],
+      "angle": "cek kebiasaan"
+    }
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "id": "buka",
+      "layout": "opening",
+      "products": [
+        "product-a",
+        "product-b",
+        "product-c",
+        "product-d"
+      ],
+      "say": "Lampu kamar udah nyala, tapi masih ada yang gelap. Di sebelah mana?",
+      "title": "Gelapnya di sebelah mana?",
+      "evidence": [
+        "a1",
+        "b1",
+        "c1",
+        "d1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "01",
+          "motion": "rise"
+        },
+        {
+          "product": "product-b",
+          "photo": "01",
+          "motion": "rise"
+        },
+        {
+          "product": "product-c",
+          "photo": "01",
+          "motion": "rise"
+        },
+        {
+          "product": "product-d",
+          "photo": "01",
+          "motion": "rise"
+        }
+      ]
+    },
+    {
+      "id": "jepit",
+      "layout": "hero",
+      "products": [
+        "product-a"
+      ],
+      "say": "Di halaman buku? Yang ini dijepit di kepala kasur, asal ada pinggirannya.",
+      "title": "Baca di kasur, dijepit",
+      "callouts": [
+        {
+          "text": "Penjepit",
+          "focus": [
+            0.5,
+            0.92
+          ],
+          "at": "dijepit"
+        }
+      ],
+      "evidence": [
+        "a1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "05",
+          "motion": "push-in"
+        }
+      ]
+    },
+    {
+      "id": "meja",
+      "layout": "hero",
+      "products": [
+        "product-b"
+      ],
+      "say": "Di samping kasur? Lampu ini nyala kalau alasnya disentuh, tapi butuh meja.",
+      "title": "Sentuh alasnya",
+      "callouts": [
+        {
+          "text": "Area sentuh",
+          "focus": [
+            0.5,
+            0.93
+          ],
+          "at": "alasnya"
+        }
+      ],
+      "evidence": [
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "02",
+          "motion": "slide"
+        },
+        {
+          "product": "product-b",
+          "photo": "06",
+          "motion": "match-cut",
+          "at": "tapi"
+        }
+      ]
+    },
+    {
+      "id": "lantai",
+      "layout": "hero",
+      "products": [
+        "product-c"
+      ],
+      "say": "Di pojok? Lampu lantai berdiri sendiri, 150 senti. Sisain tempatnya.",
+      "title": "Isi pojok yang kosong",
+      "measure": {
+        "product": "product-c",
+        "label": "150 cm",
+        "at": "150",
+        "evidence": "c1"
+      },
+      "evidence": [
+        "c1"
+      ],
+      "shots": [
+        {
+          "product": "product-c",
+          "photo": "02",
+          "motion": "parallax"
+        }
+      ]
+    },
+    {
+      "id": "strip",
+      "layout": "hero",
+      "products": [
+        "product-d"
+      ],
+      "say": "Di belakang kasur? Tempel strip 5 meter ini. Bekas perekatnya bisa tertinggal.",
+      "title": "Ditempel di belakang kasur",
+      "evidence": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "shots": [
+        {
+          "product": "product-d",
+          "photo": "05",
+          "motion": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "pilih",
+      "layout": "recommend",
+      "products": [
+        "product-a",
+        "product-b",
+        "product-c",
+        "product-d"
+      ],
+      "say": "Nggak perlu semuanya. Cari titik gelap yang paling ganggu, mulai dari situ.",
+      "title": "Mulai dari satu titik gelap",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "Baca di kasur"
+        },
+        {
+          "product": "product-b",
+          "text": "Samping kasur"
+        },
+        {
+          "product": "product-c",
+          "text": "Pojok kamar"
+        },
+        {
+          "product": "product-d",
+          "text": "Belakang kasur"
+        }
+      ],
+      "bridge": "Setiap titik gelap dihubungkan dengan cara pasang atau tempat lampu di bukti.",
+      "evidence": [
+        "a1",
+        "b1",
+        "c1",
+        "d1",
+        "d2"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "03",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-b",
+          "photo": "03",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-c",
+          "photo": "03",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-d",
+          "photo": "03",
+          "motion": "rack-focus"
+        }
+      ]
+    },
+    {
+      "id": "cek",
+      "layout": "cta",
+      "products": [
+        "product-a",
+        "product-b",
+        "product-c",
+        "product-d"
+      ],
+      "say": "Udah ketemu? Cek cara pasangnya di keranjang bawah.",
+      "title": "Lihat cara pasangnya dulu",
+      "button": "Cek cara pasangnya",
+      "evidence": [],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "08",
+          "motion": "pan"
+        },
+        {
+          "product": "product-b",
+          "photo": "08",
+          "motion": "pan"
+        },
+        {
+          "product": "product-c",
+          "photo": "08",
+          "motion": "pan"
+        },
+        {
+          "product": "product-d",
+          "photo": "08",
+          "motion": "pan"
+        }
+      ]
+    }
+  ],
+  "look": {
+    "style": 8,
+    "palette": "urban-mist",
+    "by": "pick-look"
+  }
+}

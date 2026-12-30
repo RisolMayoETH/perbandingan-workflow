@@ -1,63 +1,59 @@
-# Workflow video perbandingan
+# Workflow
 
-```mermaid
-flowchart TD
-  A[Pilih dua produk] --> B[Ambil data dengan ekstensi Shopee]
-  B --> C[mulai.mjs: folder kerja dan undian warna]
-  C --> D[Tulis dilema, 3 ronde, dan sumbernya]
-  D --> E{cek.mjs dan nilai.json}
-  E -- belum kuat --> D
-  E -- lolos --> F[prompt-foto.mjs, lalu Muse atau Gemini]
-  F --> G[Potong latar foto]
-  G --> H[Pratinjau 1 gambar per kalimat]
-  H --> I{Kamu setuju?}
-  I -- revisi --> D
-  I -- setuju --> J[suara.mjs dan pratinjau ulang]
-  J --> K{Render di mana?}
-  K -- laptop --> L[render.mjs --final]
-  K -- Muse atau Colab --> M[paket.mjs]
-  L --> N[Cek di ponsel, lalu tayang]
-  M --> N
+24 langkah dari data produk sampai video. Perintah lengkapnya ada di [RUNBOOK](skills/multi-produk/RUNBOOK.md).
+
+**P** dikerjakan pengguna, **A** oleh agent, **S** oleh skrip.
+
+| No | Langkah | Siapa | Hasil | Pemeriksaan |
+|---|---|---|---|---|
+| 1 | Ambil data produk dengan ekstensi | P | Folder produk berisi `product.json` dan foto asli | |
+| 2 | Buat proyek, `start.mjs` | S | `episode.json`, `ref/` | |
+| 3 | Lihat semua foto asli dan teks penjual | A | | |
+| 4 | Jawab 12 pertanyaan per produk | A | `analysis.json` | |
+| 5 | Periksa bukti ke sumbernya | A | `evidence[]` terverifikasi | |
+| 6 | Tulis satu pertanyaan pembelian | A | `question` | |
+| 7 | Pilih format cerita, `outline.mjs` | A | Kerangka adegan | |
+| 8 | Tulis dan nilai minimal 5 hook | A | `hooks[]` | |
+| 9 | Tulis adegan | A | `scenes[]` | `--stage script` |
+| 10 | Review naskah oleh lima peran, lalu revisi | A | `review.json` | |
+| 11 | Isi identitas dan pilih layar, `photos.py colors` | A, S | `identity`, `chroma` | |
+| 12 | Buat prompt, `photo-prompts.mjs` | S | `prompts/`, 8 per produk | |
+| 13 | Pengguna membuat foto 01. Agent membandingkannya dengan foto asli | P, A | `raw/.../01` | |
+| 14 | Pengguna membuat foto 02 sampai 08 dengan 01 sebagai acuan. Agent membandingkan lagi | P, A | `raw/` | |
+| 15 | Potong latar, `photos.py key` | S | `photos/` | |
+| 16 | Periksa mutu dan kemiripan | S, A | `qc/` | `photos.py qc`, `confirm-photo.mjs` |
+| 17 | Undi style dan palet, `pick-look.mjs` | S | `look` | `--stage assets`, lalu `--stage preview` |
+| 18 | Preview gambar | S | `preview/lembar.jpg` | |
+| 19 | **Berhenti. Pengguna menyetujui gambar** | **P** | `approvals.json` | |
+| 20 | Buat suara, `voice.mjs` | S | `audio/` | `--stage audio` |
+| 21 | Preview video 360x640 | S | `preview/video.mp4` | |
+| 22 | Review preview oleh lima peran, lalu revisi | A | `review.json` | |
+| 23 | **Berhenti. Pengguna menyetujui video** | **P** | `approvals.json` | `--stage final` |
+| 24 | Render final, atau paket ZIP untuk Colab dan Muse | S | MP4 atau ZIP | `--stage package` |
+
+Bila langkah 22 menemukan masalah penting, perbaiki lalu kembali ke langkah 18 atau 21 sebelum videonya dikirim ke pengguna. Aset yang berubah membatalkan persetujuan lama.
+
+## Isi folder kerja
+
+```
+job/kipas/
+  episode.json      data video
+  analysis.json     analisis produk
+  review.json       hasil review
+  approvals.json    persetujuan dan sidik jari aset
+  ref/product-a/    foto asli dan seller.txt
+  prompts/          prompt foto
+  raw/product-a/    hasil generator, masih berlatar hijau atau magenta
+  matte/product-a/  topeng, bila diperlukan
+  photos/product-a/ PNG transparan yang dipakai video
+  footage/          rekaman asli, bila ada
+  qc/               hasil pemeriksaan foto
+  audio/            suara dan waktu per kata
+  preview/          lembar gambar dan video preview
 ```
 
-## Siapa mengerjakan apa
+Folder `job/` tidak ikut ke Git.
 
-| Tahap | Kamu | Agent | Hasil |
-|---|---|---|---|
-| 1. Pilih produk | Tentukan dua produk, simpan lewat ekstensi | Menolak pasangan yang tidak sebanding | Dua folder produk, atau satu folder dan satu nama barang biasa |
-| 2. Mulai | | `mulai.mjs` | `job/<slug>/` dan palet |
-| 3. Naskah | | Isi `episode.json` dan `nilai.json` | Lolos `cek.mjs` |
-| 4. Foto | Jalankan prompt di Muse atau Gemini | Tulis prompt, periksa, potong latar | `foto/` |
-| 5. Pratinjau | **Setujui atau minta revisi** | `render.mjs`, periksa sendiri dulu | `pratinjau/lembar.jpg` |
-| 6. Suara | Pilih suara bila mau ganti | `suara.mjs`, pratinjau ulang | `audio/` |
-| 7. Render | | `render.mjs --final` atau `paket.mjs` | `video.mp4` atau ZIP |
-| 8. Tayang | Unggah dan tautkan produk | | |
+## Persetujuan
 
-Dua gerbang yang tidak boleh dilewati: naskah lolos `cek.mjs`, dan pratinjau disetujui kamu.
-
-## Perintah untuk agent
-
-> Baca skills/timbang-produk/SKILL.md dan ikuti urutannya. Bandingkan [A] dengan [B] untuk Shopee. Data produknya ada di [folder]. Kirim naskah dan pratinjau dulu, jangan render sebelum aku setujui.
-
-## Memilih pasangan produk
-
-Pasangan yang bagus punya **dilema nyata**: orang memang ragu di antara keduanya, dan masing-masing cocok untuk kebutuhan berbeda.
-
-| Mode | Contoh | Tautan |
-|---|---|---|
-| `biasa-vs-upgrade` | Kipas biasa vs kipas 3 in 1 | Yang upgrade |
-| `dua-produk` | Blender portabel vs blender kaca | Keduanya |
-| `varian` | Rak 3 susun vs 5 susun | Produk yang sama |
-
-Lewati pasangan yang satu sisinya unggul di semua hal, atau yang bedanya hanya warna.
-
-## Setelah tayang
-
-Catat retensi 3 detik, persen tonton habis, dan klik. Perbaiki satu hal saja per video berikutnya:
-
-| Yang rendah | Ubah |
-|---|---|
-| Retensi 3 detik | Hook dan dilemanya |
-| Tonton habis | Urutan ronde, buang kalimat spesifikasi |
-| Klik | Kalimat "pilih B kalau..." dan alasan membuka keranjang |
-| Komentar | Ronde terakhir, buat hasilnya lebih bisa diperdebatkan tetapi tetap berdasar |
+Persetujuan mencatat sidik jari semua yang memengaruhi hasil: naskah, foto, rekaman, style, palet, suara, waktu kata, musik, bayangan foto, setelan render, dan versi mesin. Render final dan ZIP memakai daftar yang sama. Satu berkas berubah berarti preview dibuat ulang.

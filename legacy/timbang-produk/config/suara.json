@@ -1,0 +1,9 @@
+{
+  "elevenlabs": {
+    "suara": "zjmMdjff4JG35O3EQJBV",
+    "model": "eleven_v4",
+    "setelan": { "stability": 0.45, "similarity_boost": 0.8 },
+    "percepat": 1.08
+  },
+  "edge": { "suara": "id-ID-ArdiNeural", "laju": "+14%", "nada": "+4Hz", "percepat": 1 }
+}

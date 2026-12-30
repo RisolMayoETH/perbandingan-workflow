@@ -1,0 +1,47 @@
+{
+  "question": "Rak 3, 4, atau 5 susun, mana yang pas dengan ruang di dapurku?",
+  "products": {
+    "product-a": {
+      "function": "Menyimpan barang dapur",
+      "problem": "Barang berserakan di bawah meja",
+      "usefulFeatures": "Tinggi 60 cm",
+      "howToUse": "Susun rak lalu taruh barang ringan di atas",
+      "difference": "Paling pendek dari ketiganya",
+      "limitations": "Beban maksimalnya tidak ditulis penjual",
+      "bestFor": "Dapur dengan ruang di bawah meja",
+      "situation": "Kolong meja masih kosong",
+      "checkBeforeBuying": "Tinggi kolong meja",
+      "unknown": "Beban maksimal tiap rak",
+      "visualDetails": "Tinggi dibanding varian lain",
+      "reasonToLook": "Masuk ke ruang yang rendah"
+    },
+    "product-b": {
+      "function": "Menyimpan barang dapur",
+      "problem": "Celah samping kulkas tidak terpakai",
+      "usefulFeatures": "Tinggi 80 cm",
+      "howToUse": "Susun rak lalu isi dari bawah",
+      "difference": "Di tengah antara dua varian lain",
+      "limitations": "Beban maksimalnya tidak ditulis penjual",
+      "bestFor": "Dapur dengan celah samping kulkas",
+      "situation": "Celah kosong selebar rak",
+      "checkBeforeBuying": "Lebar celah minimal 40 cm",
+      "unknown": "Beban maksimal tiap rak",
+      "visualDetails": "Tinggi dibanding varian lain",
+      "reasonToLook": "Pilihan tengah"
+    },
+    "product-c": {
+      "function": "Menyimpan barang dapur",
+      "problem": "Barang banyak, lantai sempit",
+      "usefulFeatures": "Tinggi 100 cm dengan lima rak",
+      "howToUse": "Taruh barang berat di bawah",
+      "difference": "Paling banyak tingkatnya",
+      "limitations": "Beban maksimalnya tidak ditulis penjual",
+      "bestFor": "Dapur dengan dinding kosong",
+      "situation": "Barang banyak di lantai sempit",
+      "checkBeforeBuying": "Tinggi jendela atau stopkontak",
+      "unknown": "Beban maksimal tiap rak",
+      "visualDetails": "Jumlah rak dan tingginya",
+      "reasonToLook": "Memakai ruang ke atas"
+    }
+  }
+}

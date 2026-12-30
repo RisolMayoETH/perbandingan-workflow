@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 2,
+  "simulation": true,
+  "slug": "kipas-biasa-vs-3in1",
+  "platform": "shopee",
+  "mode": "upgrade",
+  "duration": "standard",
+  "story": "worth-the-upgrade",
+  "question": "Kalau kipasnya cuma dipakai di kamar, perlu yang 3 in 1 atau cukup kipas berdiri?",
+  "products": [
+    {
+      "id": "product-a",
+      "name": "Kipas berdiri",
+      "fullName": "Kipas berdiri biasa",
+      "kind": "kipas",
+      "brand": null,
+      "url": null,
+      "variant": null,
+      "affiliate": false,
+      "generic": true,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [],
+      "specs": {},
+      "features": [
+        "Dipakai berdiri di lantai"
+      ],
+      "benefits": [
+        "Tidak perlu dirakit ulang"
+      ],
+      "limitations": [
+        "Tidak bisa dijadikan kipas meja"
+      ],
+      "audience": [
+        "Yang menaruh kipas di satu tempat"
+      ],
+      "category": "kipas",
+      "color": "#3C4550",
+      "identity": {
+        "shape": "round fan head on a fixed pole with a square base",
+        "proportion": "pole about three times the fan head diameter",
+        "color": "dark gray",
+        "material": "plastic housing and metal grille",
+        "texture": "smooth matte",
+        "logo": "tidak ada",
+        "componentCount": "one fan head, one pole, one base",
+        "buttons": "push buttons on the pole",
+        "joints": "no visible removable joint",
+        "dimensions": "tidak terlihat",
+        "signature": "square base",
+        "configurations": "one standing position"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-a/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-a/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-a/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-a/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the motor housing and cable exit",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-a/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the blade and grille arrangement faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-a/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the control panel or knob faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-a/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the documented height or base position",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-a/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-b",
+      "name": "Kipas 3 in 1",
+      "fullName": "Kipas angin 3 in 1 tiang lepas pasang (simulasi)",
+      "kind": "kipas",
+      "brand": null,
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-b/01.jpg",
+        "ref/product-b/02.jpg",
+        "ref/product-b/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Tiang bisa dilepas",
+        "Tiga posisi tinggi"
+      ],
+      "benefits": [
+        "Satu kipas untuk meja dan lantai"
+      ],
+      "limitations": [
+        "Ganti tinggi perlu lepas pasang tiang"
+      ],
+      "audience": [
+        "Yang sering memindahkan kipas dari lantai ke meja"
+      ],
+      "category": "kipas",
+      "color": "#ECEFF1",
+      "identity": {
+        "shape": "round fan head on a slim pole with a round flat base",
+        "proportion": "pole about three times the fan head diameter",
+        "color": "matte white",
+        "material": "plastic housing and metal grille",
+        "texture": "smooth matte",
+        "logo": "tidak terlihat",
+        "componentCount": "one fan head, two pole sections, one base",
+        "buttons": "one rotary knob on the front of the base",
+        "joints": "one visible twist joint in the middle of the pole",
+        "dimensions": "tidak terlihat",
+        "signature": "visible twist joint on the pole",
+        "configurations": "table, medium and standing height"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-b/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-b/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-b/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-b/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the motor housing and cable exit",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-b/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the pole joint and fan head faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-b/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the round base and control knob faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-b/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the short table position without the pole",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-b/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a1",
+      "productId": "product-a",
+      "type": "general",
+      "attribute": "placement",
+      "value": "lantai",
+      "unit": null,
+      "source": "Pengetahuan umum tentang jenis barang ini (simulasi)",
+      "verified": true,
+      "keywords": [
+        "berdiri",
+        "tempat",
+        "colok",
+        "pindah"
+      ]
+    },
+    {
+      "id": "b1",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "height_positions",
+      "value": 3,
+      "unit": "posisi",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "tiang",
+        "dilepas",
+        "meja",
+        "lantai",
+        "pindah"
+      ]
+    },
+    {
+      "id": "b2",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "height_change",
+      "value": "lepas pasang tiang",
+      "unit": null,
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true,
+      "keywords": [
+        "ganti",
+        "tinggi",
+        "sambungan"
+      ]
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Kipas 3 in 1 buat di kamar doang, kepakai nggak sih?",
+      "visual": "Kipas 3 in 1 dan kipas berdiri bersisian",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 5,
+        "clarity": 5,
+        "visual": 4,
+        "holding": 4,
+        "evidence": 5,
+        "loop": 4,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "loop": "Fitur 3 in 1 kepakai atau tidak kalau cuma di kamar?",
+      "answeredIn": "pilih",
+      "answer": "Nggak pernah pindah, yang berdiri cukup. Sering pindah ke meja, baru 3 in 1",
+      "angle": "momen di kamar"
+    },
+    {
+      "text": "Siang di meja, malam di lantai. Kipasnya harus dua?",
+      "visual": "Kipas 3 in 1 pindah dari posisi meja ke posisi berdiri",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 5,
+        "holding": 4,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "b1"
+      ],
+      "angle": "hemat barang"
+    },
+    {
+      "text": "Kipasmu selama ini pernah pindah tempat nggak?",
+      "visual": "Kipas berdiri sendirian di layar",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 3,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1"
+      ],
+      "angle": "cek kebiasaan"
+    },
+    {
+      "text": "Bagian kipas 3 in 1 yang bakal kamu pegang terus: sambungan tiangnya.",
+      "visual": "Sambungan tiang dari dekat",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 3,
+        "visual": 5,
+        "holding": 4,
+        "evidence": 5,
+        "loop": 3,
+        "benefit": 3
+      },
+      "evidence": [
+        "b2"
+      ],
+      "angle": "detail tiang"
+    },
+    {
+      "text": "Nggak semua kamar butuh kipas 3 in 1.",
+      "visual": "Kipas 3 in 1 mundur, kipas berdiri maju",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 3,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "bantahan"
+    }
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "id": "buka",
+      "layout": "opening",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Kipas 3 in 1 buat di kamar doang, kepakai nggak sih?",
+      "title": "3 in 1 di kamar, kepakai?",
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "01",
+          "motion": "rise"
+        },
+        {
+          "product": "product-b",
+          "photo": "01",
+          "motion": "rise"
+        }
+      ]
+    },
+    {
+      "id": "berdiri",
+      "layout": "hero",
+      "products": [
+        "product-a"
+      ],
+      "say": "Kipas berdiri tinggal colok, tapi nggak bisa jadi kipas meja.",
+      "title": "Tinggal colok di lantai",
+      "evidence": [
+        "a1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "03",
+          "motion": "push-in"
+        }
+      ]
+    },
+    {
+      "id": "tiga-posisi",
+      "layout": "feature",
+      "products": [
+        "product-b"
+      ],
+      "say": "Yang 3 in 1 ada tiga posisi. Lepas tiangnya, jadi kipas meja.",
+      "title": "Bisa turun jadi kipas meja",
+      "points": [
+        {
+          "text": "Tiga posisi tinggi",
+          "at": "tiga"
+        }
+      ],
+      "evidence": [
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "02",
+          "motion": "slide"
+        },
+        {
+          "product": "product-b",
+          "photo": "07",
+          "motion": "match-cut",
+          "at": "Lepas"
+        }
+      ]
+    },
+    {
+      "id": "tiang",
+      "layout": "detail",
+      "products": [
+        "product-b"
+      ],
+      "say": "Tapi tiap ganti tinggi, tiangnya dibongkar pasang lagi.",
+      "title": "Ganti tinggi, bongkar dulu",
+      "callouts": [
+        {
+          "text": "Sambungan tiang",
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "at": "tiangnya"
+        }
+      ],
+      "evidence": [
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "05",
+          "motion": "detail-zoom",
+          "focus": [
+            0.5,
+            0.52
+          ],
+          "zoom": 1.8
+        }
+      ]
+    },
+    {
+      "id": "pilih",
+      "layout": "recommend",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Nggak pernah pindah? Yang berdiri cukup. Sering pindah ke meja? Baru 3 in 1.",
+      "title": "Kepakai kalau sering pindah",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "Nggak pernah pindah",
+          "at": "Nggak pernah"
+        },
+        {
+          "product": "product-b",
+          "text": "Sering pindah ke meja",
+          "at": "Sering"
+        }
+      ],
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "02",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-b",
+          "photo": "02",
+          "motion": "rack-focus"
+        }
+      ]
+    },
+    {
+      "id": "cek",
+      "layout": "cta",
+      "products": [
+        "product-b"
+      ],
+      "say": "Cek tinggi tiang yang 3 in 1 di keranjang bawah.",
+      "title": "Bandingkan sama tinggi mejamu",
+      "button": "Cek tinggi tiangnya",
+      "evidence": [
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "08",
+          "motion": "bounce"
+        }
+      ]
+    }
+  ],
+  "look": {
+    "style": 5,
+    "palette": "sage-ink",
+    "by": "pick-look"
+  }
+}

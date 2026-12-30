@@ -1,0 +1,12 @@
+{
+  "1": { "name": "Bright Studio", "footage": false, "voice": "energetic", "music": "bright", "look": "Judul Anton huruf besar, teks berjalan raksasa samar, cincin studio berputar, sapuan diagonal" },
+  "2": { "name": "Editorial", "footage": false, "voice": "calm", "music": "calm", "look": "Jakarta Sans tebal dengan aksen Instrument Serif miring, garis emas, penunjuk melengkung, tirai vertikal" },
+  "3": { "name": "POV Organic", "footage": false, "voice": "warm", "music": "warm", "look": "Outfit dan tulisan tangan Caveat, sapuan stabilo, panah coretan, geser galeri" },
+  "4": { "name": "Kinetic Pop", "footage": false, "voice": "energetic", "music": "bright", "look": "Bricolage Grotesque, gelombang warna, pita miring bernomor, perpindahan cambuk" },
+  "5": { "name": "Upgrade Check", "footage": false, "voice": "crisp", "music": "warm", "look": "Space Grotesk, tanda registrasi, kolom fokus aktif, judul muncul dari kabur" },
+  "6": { "name": "Femme Chic", "footage": false, "voice": "warm_feminine", "music": "calm", "look": "Instrument Serif miring, garis tipis, siku sudut, sapuan sutra" },
+  "7": { "name": "Real Life UGC", "footage": true, "voice": "warm", "music": "warm", "look": "Rekaman asli penuh layar, judul Arimo rata kiri" },
+  "8": { "name": "Premium Cinematic", "footage": false, "voice": "calm", "music": "calm", "look": "Gelasio miring di tengah, cahaya lokal, perpindahan pudar" },
+  "9": { "name": "Product Demonstration", "footage": true, "voice": "crisp", "music": "warm", "look": "Rekaman asli 90%, langkah bernomor dan garis kemajuan, rata kiri" },
+  "10": { "name": "Native Social Review", "footage": false, "voice": "warm", "music": "bright", "look": "Arimo tebal di tengah dengan garis bawah aksen, produk 90%" }
+}

@@ -1,10 +1,15 @@
 node_modules/
 job/
+.cache/
+**/preview/
 **/pratinjau/
 **/audio/
-video.mp4
+**/qc/
+riwayat-tampilan.json
 laporan.json
+*.mp4
 *.zip
+*.tmp*
 __pycache__/
 .DS_Store
 Thumbs.db

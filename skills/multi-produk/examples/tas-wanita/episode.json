@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 2,
+  "simulation": true,
+  "slug": "tas-wanita",
+  "platform": "tiktok",
+  "mode": "same-category",
+  "duration": "standard",
+  "story": "hidden-details",
+  "question": "Bagian mana dari tas selempang yang harus dilihat sebelum memilih?",
+  "products": [
+    {
+      "id": "product-a",
+      "name": "Tas resleting",
+      "fullName": "Tas selempang wanita resleting 3 ruang (simulasi)",
+      "kind": "tas",
+      "brand": "Merek Contoh E",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-a/01.jpg",
+        "ref/product-a/02.jpg",
+        "ref/product-a/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Resleting penuh",
+        "3 ruang"
+      ],
+      "benefits": [
+        "Isi tertutup dari ujung ke ujung"
+      ],
+      "limitations": [
+        "Harus ditarik dulu setiap dibuka"
+      ],
+      "audience": [
+        "Yang ingin isi tas tertutup penuh"
+      ],
+      "category": "tas",
+      "color": "#5A3A2E",
+      "identity": {
+        "shape": "rectangular crossbody bag",
+        "proportion": "wider than tall",
+        "color": "dark brown",
+        "material": "synthetic leather look",
+        "texture": "fine grain",
+        "logo": "small metal plate",
+        "componentCount": "one body, one strap, one zipper",
+        "buttons": "tidak ada",
+        "joints": "strap clips to side rings",
+        "dimensions": "tidak terlihat",
+        "signature": "full-length zipper",
+        "configurations": "zipper open or closed"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-a/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-a/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-a/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-a/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the back panel and strap anchor points",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-a/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the full-length zipper faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-a/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the strap anchor and buckle faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-a/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the bag open showing three compartments",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-a/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    },
+    {
+      "id": "product-b",
+      "name": "Tas magnet",
+      "fullName": "Tas selempang wanita kancing magnet 2 ruang (simulasi)",
+      "kind": "tas",
+      "brand": "Merek Contoh F",
+      "url": null,
+      "variant": null,
+      "affiliate": true,
+      "generic": false,
+      "seller": {
+        "price": null,
+        "variants": [],
+        "capturedAt": null
+      },
+      "refs": [
+        "ref/product-b/01.jpg",
+        "ref/product-b/02.jpg",
+        "ref/product-b/03.jpg"
+      ],
+      "specs": {},
+      "features": [
+        "Kancing magnet",
+        "2 ruang"
+      ],
+      "benefits": [
+        "Dibuka dengan satu gerakan"
+      ],
+      "limitations": [
+        "Ada celah di sisi penutup"
+      ],
+      "audience": [
+        "Yang sering ambil barang"
+      ],
+      "category": "tas",
+      "color": "#B08A62",
+      "identity": {
+        "shape": "rectangular crossbody bag with a flap",
+        "proportion": "wider than tall",
+        "color": "camel",
+        "material": "synthetic leather look",
+        "texture": "smooth",
+        "logo": "tidak ada",
+        "componentCount": "one body, one flap, one strap",
+        "buttons": "one magnetic snap under the flap",
+        "joints": "strap sewn to the back panel",
+        "dimensions": "tidak terlihat",
+        "signature": "front flap",
+        "configurations": "flap open or closed"
+      },
+      "chroma": {
+        "key": "green",
+        "reason": "Tidak ada bagian hijau pada produk"
+      },
+      "photos": [
+        {
+          "id": "01",
+          "role": "master-hero",
+          "file": "photos/product-b/01-master-hero.png",
+          "purpose": "Foto utama dan identitas visual produk",
+          "view": "front three-quarter hero view that shows the complete silhouette",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "02",
+          "role": "front",
+          "file": "photos/product-b/02-front.png",
+          "purpose": "Menjelaskan bentuk dan proporsi dari depan",
+          "view": "straight-on front view, camera level, true symmetry or asymmetry preserved",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "03",
+          "role": "three-quarter",
+          "file": "photos/product-b/03-three-quarter.png",
+          "purpose": "Memperlihatkan kedalaman dari sisi berlawanan",
+          "view": "opposite three-quarter view that reveals depth and the second side",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "04",
+          "role": "side-rear",
+          "file": "photos/product-b/04-side-rear.png",
+          "purpose": "Bagian samping atau belakang yang punya fungsi",
+          "view": "clean side or rear view showing the back panel and strap anchor points",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "05",
+          "role": "primary-detail",
+          "file": "photos/product-b/05-primary-detail.png",
+          "purpose": "Detail fitur utama yang dijelaskan video",
+          "view": "complete product angled so the magnetic snap flap faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "06",
+          "role": "secondary-detail",
+          "file": "photos/product-b/06-secondary-detail.png",
+          "purpose": "Detail kedua yang relevan untuk keputusan",
+          "view": "complete product angled so the side gap below the flap faces the lens in sharp focus",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "07",
+          "role": "configuration",
+          "file": "photos/product-b/07-configuration.png",
+          "purpose": "Konfigurasi yang benar-benar tersedia dan terbukti",
+          "view": "the product in its documented configuration: the flap open showing two compartments",
+          "refs": [],
+          "evidence": []
+        },
+        {
+          "id": "08",
+          "role": "final-beauty",
+          "file": "photos/product-b/08-final-beauty.png",
+          "purpose": "Foto penutup untuk keputusan pembelian",
+          "view": "refined low three-quarter beauty view, calm and premium",
+          "refs": [],
+          "evidence": []
+        }
+      ],
+      "footage": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a1",
+      "productId": "product-a",
+      "type": "photo",
+      "attribute": "closure",
+      "value": "resleting",
+      "unit": null,
+      "source": "ref/product-a/01.jpg",
+      "verified": true,
+      "keywords": [
+        "penutup",
+        "tertutup",
+        "rapat"
+      ]
+    },
+    {
+      "id": "a2",
+      "productId": "product-a",
+      "type": "listing",
+      "attribute": "compartment_count",
+      "value": 3,
+      "unit": "ruang",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true
+    },
+    {
+      "id": "b1",
+      "productId": "product-b",
+      "type": "photo",
+      "attribute": "closure",
+      "value": "magnet",
+      "unit": null,
+      "source": "ref/product-b/01.jpg",
+      "verified": true,
+      "keywords": [
+        "penutup",
+        "angkat",
+        "ambil"
+      ]
+    },
+    {
+      "id": "b2",
+      "productId": "product-b",
+      "type": "listing",
+      "attribute": "compartment_count",
+      "value": 2,
+      "unit": "ruang",
+      "source": "Simulasi spesifikasi penjual",
+      "verified": true
+    },
+    {
+      "id": "b3",
+      "productId": "product-b",
+      "type": "photo",
+      "attribute": "side_gap",
+      "value": "celah",
+      "unit": null,
+      "source": "ref/product-b/01.jpg",
+      "verified": true,
+      "keywords": [
+        "sisi",
+        "kecil",
+        "samping"
+      ],
+      "limitation": true
+    }
+  ],
+  "hooks": [
+    {
+      "text": "Jangan lihat warna dulu. Ada bagian tas yang kamu pegang tiap hari.",
+      "visual": "Dua tas beda warna, lalu mendekat ke penutup",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 5,
+        "clarity": 4,
+        "visual": 5,
+        "holding": 5,
+        "evidence": 4,
+        "loop": 5,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "loop": "Bagian mana yang dipegang tiap hari, dan mana yang cocok?",
+      "answeredIn": "jawab",
+      "answer": "Penutupnya: tertutup rapat pakai resleting, sering ambil barang pakai magnet",
+      "angle": "bagian yang disentuh"
+    },
+    {
+      "text": "HP bunyi di dalam tas. Tarik resleting atau angkat magnet?",
+      "visual": "Dua penutup dari dekat",
+      "scores": {
+        "relevance": 5,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "momen HP bunyi"
+    },
+    {
+      "text": "Tasmu lebih sering tertutup, atau bolak-balik dibuka?",
+      "visual": "Tas terbuka lalu tertutup",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 4,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "angle": "cek kebiasaan"
+    },
+    {
+      "text": "Isi tasmu campur jadi satu? Hitung dulu ruangnya.",
+      "visual": "Bagian dalam dua tas",
+      "scores": {
+        "relevance": 4,
+        "curiosity": 3,
+        "clarity": 4,
+        "visual": 4,
+        "holding": 3,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 4
+      },
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "angle": "isi tas"
+    },
+    {
+      "text": "Ruangnya beda, tapi bukan itu yang dicek duluan.",
+      "visual": "Bagian dalam, lalu mundur ke penutup",
+      "scores": {
+        "relevance": 3,
+        "curiosity": 4,
+        "clarity": 3,
+        "visual": 4,
+        "holding": 4,
+        "evidence": 4,
+        "loop": 3,
+        "benefit": 3
+      },
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "angle": "urutan cek"
+    }
+  ],
+  "hook": 0,
+  "scenes": [
+    {
+      "id": "buka",
+      "layout": "opening",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Jangan lihat warna dulu. Ada bagian tas yang kamu pegang tiap hari.",
+      "title": "Warna belakangan",
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "01",
+          "motion": "push-in"
+        },
+        {
+          "product": "product-b",
+          "photo": "01",
+          "motion": "push-in"
+        }
+      ]
+    },
+    {
+      "id": "resleting",
+      "layout": "detail",
+      "products": [
+        "product-a"
+      ],
+      "say": "Penutupnya. Ini resleting: rapat, tapi harus ditarik dulu.",
+      "title": "Resleting dari ujung ke ujung",
+      "callouts": [
+        {
+          "text": "Resleting penuh",
+          "focus": [
+            0.5,
+            0.36
+          ],
+          "at": "resleting"
+        }
+      ],
+      "evidence": [
+        "a1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "05",
+          "motion": "detail-zoom",
+          "focus": [
+            0.5,
+            0.36
+          ],
+          "zoom": 1.7
+        }
+      ]
+    },
+    {
+      "id": "magnet",
+      "layout": "detail",
+      "products": [
+        "product-b"
+      ],
+      "say": "Ini magnet. Angkat, kebuka. Tapi sisinya ada celah kecil.",
+      "title": "Cepat dibuka, ada celahnya",
+      "callouts": [
+        {
+          "text": "Kancing magnet",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "at": "magnet"
+        },
+        {
+          "text": "Celah samping",
+          "focus": [
+            0.9,
+            0.35
+          ],
+          "at": "celah"
+        }
+      ],
+      "evidence": [
+        "b1",
+        "b3"
+      ],
+      "shots": [
+        {
+          "product": "product-b",
+          "photo": "05",
+          "motion": "reveal"
+        },
+        {
+          "product": "product-b",
+          "photo": "07",
+          "motion": "match-cut",
+          "at": "Angkat"
+        }
+      ]
+    },
+    {
+      "id": "ruang",
+      "layout": "compare",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Isinya mau dipisah? Yang resleting tiga ruang, magnet dua.",
+      "title": "Isinya campur atau dipisah?",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "3 ruang",
+          "at": "tiga",
+          "evidence": [
+            "a2"
+          ]
+        },
+        {
+          "product": "product-b",
+          "text": "2 ruang",
+          "at": "dua",
+          "evidence": [
+            "b2"
+          ]
+        }
+      ],
+      "evidence": [
+        "a2",
+        "b2"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "07",
+          "motion": "rack-focus"
+        },
+        {
+          "product": "product-b",
+          "photo": "07",
+          "motion": "rack-focus"
+        }
+      ]
+    },
+    {
+      "id": "jawab",
+      "layout": "recommend",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Mau tertutup rapat, pilih resleting. Bolak-balik ambil barang, magnet. Warna belakangan.",
+      "title": "Pilih dari penutupnya",
+      "points": [
+        {
+          "product": "product-a",
+          "text": "Mau tertutup rapat",
+          "at": "Mau"
+        },
+        {
+          "product": "product-b",
+          "text": "Bolak-balik ambil barang",
+          "at": "Bolak-balik"
+        }
+      ],
+      "evidence": [
+        "a1",
+        "b1"
+      ],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "03",
+          "motion": "split"
+        },
+        {
+          "product": "product-b",
+          "photo": "03",
+          "motion": "split"
+        }
+      ]
+    },
+    {
+      "id": "cek",
+      "layout": "cta",
+      "products": [
+        "product-a",
+        "product-b"
+      ],
+      "say": "Cek ukuran dalamnya di keranjang kuning.",
+      "title": "Ponselmu masuk nggak?",
+      "button": "Cek ukuran dalamnya",
+      "evidence": [],
+      "shots": [
+        {
+          "product": "product-a",
+          "photo": "08",
+          "motion": "pull-out"
+        },
+        {
+          "product": "product-b",
+          "photo": "08",
+          "motion": "pull-out"
+        }
+      ]
+    }
+  ],
+  "look": {
+    "style": 2,
+    "palette": "oat-cherry",
+    "by": "pick-look"
+  }
+}

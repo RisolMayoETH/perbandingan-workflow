@@ -1,0 +1,61 @@
+{
+  "question": "Lampu tambahan apa yang pas untuk kebiasaanku di kamar?",
+  "products": {
+    "product-a": {
+      "function": "Memberi cahaya terarah untuk membaca",
+      "problem": "Lampu utama mengganggu teman sekamar",
+      "usefulFeatures": "Penjepit dan leher lentur",
+      "howToUse": "Jepit ke kepala kasur, arahkan ke buku",
+      "difference": "Dipasang tanpa meja",
+      "limitations": "Butuh pinggiran untuk dijepit",
+      "bestFor": "Orang yang membaca di kasur",
+      "situation": "Malam hari saat orang lain tidur",
+      "checkBeforeBuying": "Tebal pinggiran yang bisa dijepit",
+      "unknown": "Lama daya tahan baterai",
+      "visualDetails": "Penjepit dan leher",
+      "reasonToLook": "Membaca tanpa lampu utama"
+    },
+    "product-b": {
+      "function": "Cahaya kecil di samping kasur",
+      "problem": "Susah cari sakelar saat gelap",
+      "usefulFeatures": "Alas yang disentuh untuk menyala",
+      "howToUse": "Sentuh bagian alas",
+      "difference": "Menyala dengan sentuhan",
+      "limitations": "Butuh meja samping kasur",
+      "bestFor": "Orang dengan meja samping kasur",
+      "situation": "Bangun tengah malam",
+      "checkBeforeBuying": "Ukuran alas dibanding meja",
+      "unknown": "Tingkat terangnya",
+      "visualDetails": "Kap kain dan alas",
+      "reasonToLook": "Tidak perlu cari sakelar"
+    },
+    "product-c": {
+      "function": "Mengisi cahaya di pojok kamar",
+      "problem": "Pojok kamar gelap",
+      "usefulFeatures": "Berdiri sendiri setinggi 150 cm",
+      "howToUse": "Injak sakelar di kabel",
+      "difference": "Berdiri di lantai tanpa meja",
+      "limitations": "Memakan tempat di lantai",
+      "bestFor": "Orang dengan pojok kamar kosong",
+      "situation": "Duduk di kursi pojok kamar",
+      "checkBeforeBuying": "Tinggi plafon dan letak stopkontak",
+      "unknown": "Jenis bohlam yang dipakai",
+      "visualDetails": "Tiang tinggi dan alasnya",
+      "reasonToLook": "Mengisi pojok yang gelap"
+    },
+    "product-d": {
+      "function": "Cahaya tidak langsung di belakang benda",
+      "problem": "Kamar terasa datar tanpa cahaya latar",
+      "usefulFeatures": "Perekat dan panjang 5 meter",
+      "howToUse": "Bersihkan permukaan lalu tempel",
+      "difference": "Bentuknya pita yang ditempel",
+      "limitations": "Bekas perekat bisa tertinggal",
+      "bestFor": "Orang yang mau cahaya di belakang kasur",
+      "situation": "Menonton di kasur malam hari",
+      "checkBeforeBuying": "Jarak ke stopkontak",
+      "unknown": "Ketahanan perekatnya di dinding cat",
+      "visualDetails": "Gulungan pita dan perekatnya",
+      "reasonToLook": "Cahaya tanpa lampu berdiri"
+    }
+  }
+}

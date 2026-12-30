@@ -1,0 +1,12 @@
+{
+  "product-by-product": { "no": 1, "name": "Product by Product", "when": "Setiap produk punya cerita sendiri", "beats": ["opening", "hero*", "feature*", "recommend", "cta"] },
+  "feature-by-feature": { "no": 2, "name": "Feature by Feature", "when": "Bedanya jelas pada 2 atau 3 fitur yang sama", "beats": ["opening", "compare", "detail*", "compare", "recommend", "cta"] },
+  "problem-solution": { "no": 3, "name": "Problem and Solution", "when": "Pembeli punya masalah nyata", "beats": ["opening", "hero*", "detail*", "recommend", "cta"] },
+  "buyer-scenario": { "no": 4, "name": "Buyer Scenario", "when": "Pilihan bergantung pada kebiasaan pembeli", "beats": ["opening", "feature*", "recommend", "closing", "cta"] },
+  "hidden-details": { "no": 5, "name": "Hidden Details", "when": "Ada detail penting yang jarang diperhatikan", "beats": ["opening", "detail*", "compare", "closing", "cta"] },
+  "before-you-buy": { "no": 6, "name": "Before You Buy", "when": "Ada hal yang harus dicek dulu", "beats": ["opening", "detail*", "feature*", "closing", "cta"] },
+  "variant-guide": { "no": 7, "name": "Variant Guide", "when": "Varian dari produk yang sama", "modes": ["variants"], "beats": ["opening", "compare", "hero*", "recommend", "cta"] },
+  "myth-reality": { "no": 8, "name": "Myth and Reality", "when": "Asumsi umum bisa diluruskan dengan bukti", "needs": "myth", "beats": ["opening", "compare", "detail*", "closing", "cta"] },
+  "worth-the-upgrade": { "no": 9, "name": "Worth the Upgrade", "when": "Fitur tambahan belum tentu diperlukan", "modes": ["upgrade", "variants"], "beats": ["opening", "hero*", "transition", "detail*", "recommend", "cta"] },
+  "one-problem-many-solutions": { "no": 10, "name": "One Problem, Multiple Solutions", "when": "Satu masalah, beberapa jenis produk", "modes": ["needs", "same-category", "upgrade"], "beats": ["opening", "hero*", "compare", "recommend", "cta"] }
+}
